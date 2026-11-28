@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: November 28, 2026 at 12:31 PM
+**Last Updated**: November 28, 2026 at 07:22 PM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.7%25-yellowgreen)
 
@@ -137,10 +137,44 @@ python validation/run_all_backtests.py
 
 | Matchup | Spread Pick | Total Pick | Confidence |
 |---------|-------------|------------|------------|
+| IUPUI Jaguars @ Tulsa Golden Hurricane | **HOME** (-16.0) | **UNDER** (155.5) | 64% |
+| Stonehill Skyhawks @ Notre Dame Fighting Irish | **AWAY** (+29.5) | **UNDER** (148.5) | 70% |
+| Canisius Golden Griffins @ UIC Flames | **AWAY** (+23.0) | **UNDER** (136.0) | 56% |
 | Utah Tech Trailblazers @ Santa Clara Broncos | **AWAY** (+18.5) | **UNDER** (167.0) | 61% |
+| Milwaukee Panthers @ Oregon St Beavers | **AWAY** (+18.5) | **UNDER** (159.5) | 92% |
+| Tennessee St Tigers @ Oklahoma St Cowboys | **AWAY** (+24.5) | **UNDER** (171.5) | 55% |
+| Morehead St Eagles @ East Tennessee St Buccaneers | **AWAY** (+14.0) | **OVER** (135.5) | 69% |
+| Creighton Bluejays @ Louisville Cardinals | **HOME** (-6.5) | **UNDER** (158.5) | 80% |
+| Eastern Washington Eagles @ Wyoming Cowboys | **AWAY** (+13.0) | **OVER** (147.5) | 52% |
+| Quinnipiac Bobcats @ Yale Bulldogs | **HOME** (-9.5) | **OVER** (141.0) | 66% |
 | California Golden Bears @ Minnesota Golden Gophers | **AWAY** (+10.0) | **UNDER** (141.5) | 64% |
+| South Florida Bulls @ Saint Louis Billikens | **HOME** (-4.5) | **UNDER** (164.5) | 64% |
+| Dartmouth Big Green @ Appalachian St Mountaineers | **AWAY** (+11.0) | **OVER** (138.0) | 55% |
+| UT Rio Grande Valley Vaqueros @ UNLV Rebels | **AWAY** (+10.5) | **OVER** (150.5) | 57% |
+| South Carolina St Bulldogs @ Duquesne Dukes | **AWAY** (+17.5) | **UNDER** (142.0) | 63% |
+| Rice Owls @ Arkansas St Red Wolves | **HOME** (-6.0) | **UNDER** (169.5) | 82% |
+| Rider Broncs @ Army Knights | **AWAY** (+7.0) | **OVER** (135.0) | 87% |
+| Bethune-Cookman Wildcats @ San Francisco Dons | **AWAY** (+9.5) | **OVER** (146.5) | 55% |
+| Bucknell Bison @ Pennsylvania Quakers | **AWAY** (+14.0) | **UNDER** (146.5) | 56% |
+| UL Monroe Warhawks @ Tulane Green Wave | **AWAY** (+10.5) | **UNDER** (153.0) | 54% |
+| Portland Pilots @ Stanford Cardinal | **AWAY** (+16.0) | **UNDER** (149.0) | 61% |
+| McNeese Cowboys @ Louisiana Ragin' Cajuns | **HOME** (+7.5) | **OVER** (136.5) | 34% |
+| Western Carolina Catamounts @ Charlotte 49ers | **AWAY** (+12.5) | **OVER** (143.0) | 52% |
+| North Dakota St Bison @ Boise State Broncos | **AWAY** (+9.0) | **UNDER** (155.5) | 68% |
 | Portland St Vikings @ Southern Illinois Salukis | **AWAY** (+6.5) | **UNDER** (154.0) | 77% |
+| North Dakota Fighting Hawks @ Green Bay Phoenix | **AWAY** (+8.5) | **UNDER** (148.5) | 42% |
+| William & Mary Tribe @ James Madison Dukes | **AWAY** (+7.0) | **UNDER** (162.5) | 47% |
+| South Dakota St Jackrabbits @ Fresno St Bulldogs | **HOME** (-2.0) | **UNDER** (150.5) | 55% |
+| UTSA Roadrunners @ SIU-Edwardsville Cougars | **HOME** (-1.5) | **UNDER** (145.0) | 54% |
+| Maine Black Bears @ Lafayette Leopards | **AWAY** (+7.0) | **UNDER** (134.0) | 26% |
+| Drake Bulldogs @ North Texas Mean Green | **AWAY** (-1.0) | **OVER** (140.5) | 21% |
+| Davidson Wildcats @ Florida Atlantic Owls | **HOME** (+2.5) | **UNDER** (145.5) | 44% |
+| Utah State Aggies @ New Mexico Lobos | **HOME** (+4.5) | **UNDER** (162.5) | 45% |
+| Memphis Tigers @ Dayton Flyers | **HOME** (+7.5) | **UNDER** (154.5) | 53% |
+| Loyola (Chi) Ramblers @ Massachusetts Minutemen | **HOME** (+1.5) | **OVER** (144.5) | 20% |
 | Loyola Marymount Lions @ UC San Diego Tritons | **HOME** (-1.0) | **UNDER** (155.5) | 55% |
+| Charleston Southern Buccaneers @ Morehead St Eagles | **HOME** (+2.0) | **OVER** (149.5) | 32% |
+| UMass Lowell River Hawks @ American Eagles | **AWAY** (+3.5) | **OVER** (142.0) | 4% |
 | Saint Joseph's Hawks @ Monmouth Hawks | **HOME** (+2.0) | **UNDER** (146.5) | 26% |
 
 > 📈 *ATS = Against The Spread (with Vegas lines). Updated daily via GitHub Actions.*
