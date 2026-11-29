@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: November 28, 2026 at 07:22 PM
+**Last Updated**: November 29, 2026 at 12:45 PM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.7%25-yellowgreen)
 
@@ -74,10 +74,10 @@ python validation/run_all_backtests.py
 
 | Timeframe | ATS Record | Accuracy |
 |-----------|------------|----------|
-| **Latest** (2026-11-27) | 5-3 | **62.5%** |
-| **Last 7 Days** | 10-8 | **55.6%** |
-| **Last 30 Days** | 41-33 | **55.4%** |
-| **All-Time** | 805-782 | **50.7%** |
+| **Latest** (2026-11-28) | 1-3 | **25.0%** |
+| **Last 7 Days** | 10-11 | **47.6%** |
+| **Last 30 Days** | 42-36 | **53.8%** |
+| **All-Time** | 806-785 | **50.7%** |
 
 **Over/Under Accuracy**: 51.2%
 
@@ -85,8 +85,8 @@ python validation/run_all_backtests.py
 
 | Confidence | Record | Accuracy |
 |------------|--------|----------|
-| **50%+** | 268-260 | **50.8%** |
-| **60%+** | 126-110 | **53.4%** |
+| **50%+** | 269-262 | **50.7%** |
+| **60%+** | 127-112 | **53.1%** |
 | **70%+** | 44-41 | **51.8%** |
 | **80%+** | 15-14 | **51.7%** |
 
@@ -95,17 +95,17 @@ python validation/run_all_backtests.py
 | Conference | Record | Accuracy |
 |------------|--------|----------|
 | Big South | 27-8 | **77.1%** |
-| Mountain West | 45-26 | **63.4%** |
-| Southern | 25-16 | **61.0%** |
-| United Athletic | 21-14 | **60.0%** |
-| West Coast | 27-19 | **58.7%** |
+| Mountain West | 45-27 | **62.5%** |
+| United Athletic | 22-14 | **61.1%** |
+| Southern | 25-17 | **59.5%** |
 | Patriot League | 17-12 | **58.6%** |
+| West Coast | 28-20 | **58.3%** |
 | Summit League | 17-13 | **56.7%** |
-| Atlantic Coast | 59-46 | **56.2%** |
+| Atlantic Coast | 59-47 | **55.7%** |
 | Mid-Eastern Athletic | 21-17 | **55.3%** |
 | Missouri Valley | 28-23 | **54.9%** |
-| Ohio Valley | 24-21 | **53.3%** |
 | Atlantic 10 | 42-38 | **52.5%** |
+| Ohio Valley | 24-22 | **52.2%** |
 | Southwestern Athletic | 26-24 | **52.0%** |
 | Big 12 | 56-52 | **51.9%** |
 | Big East | 33-32 | **50.8%** |
@@ -130,10 +130,10 @@ python validation/run_all_backtests.py
 
 #### Combined Statistics
 
-- **Total Predictions**: 1587
+- **Total Predictions**: 1591
 - **Overall Winner Accuracy**: 50.7%
 
-#### 📅 Predictions for Today (2026-11-28)
+#### 📅 Recent Predictions (2026-11-28)
 
 | Matchup | Spread Pick | Total Pick | Confidence |
 |---------|-------------|------------|------------|
@@ -185,7 +185,7 @@ python validation/run_all_backtests.py
 
 ### 🏆 Top 25 Team Rankings
 
-*Updated: November 28, 2026*
+*Updated: November 29, 2026*
 
 | Rank | Team | Record | Rating | Off | Def |
 |------|------|--------|--------|-----|-----|
