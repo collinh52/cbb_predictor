@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: November 29, 2026 at 07:46 PM
+**Last Updated**: November 30, 2026 at 02:41 PM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.7%25-yellowgreen)
 
@@ -74,10 +74,10 @@ python validation/run_all_backtests.py
 
 | Timeframe | ATS Record | Accuracy |
 |-----------|------------|----------|
-| **Latest** (2026-11-28) | 1-3 | **25.0%** |
-| **Last 7 Days** | 10-11 | **47.6%** |
-| **Last 30 Days** | 42-36 | **53.8%** |
-| **All-Time** | 806-785 | **50.7%** |
+| **Latest** (2026-11-29) | 1-0 | **100.0%** |
+| **Last 7 Days** | 10-10 | **50.0%** |
+| **Last 30 Days** | 43-36 | **54.4%** |
+| **All-Time** | 807-785 | **50.7%** |
 
 **Over/Under Accuracy**: 51.2%
 
@@ -85,24 +85,24 @@ python validation/run_all_backtests.py
 
 | Confidence | Record | Accuracy |
 |------------|--------|----------|
-| **50%+** | 269-262 | **50.7%** |
-| **60%+** | 127-112 | **53.1%** |
-| **70%+** | 44-41 | **51.8%** |
+| **50%+** | 270-262 | **50.8%** |
+| **60%+** | 128-112 | **53.3%** |
+| **70%+** | 45-41 | **52.3%** |
 | **80%+** | 15-14 | **51.7%** |
 
 #### 🏀 ATS Accuracy by Conference
 
 | Conference | Record | Accuracy |
 |------------|--------|----------|
-| Big South | 27-8 | **77.1%** |
+| Big South | 28-8 | **77.8%** |
 | Mountain West | 45-27 | **62.5%** |
 | United Athletic | 22-14 | **61.1%** |
 | Southern | 25-17 | **59.5%** |
 | Patriot League | 17-12 | **58.6%** |
 | West Coast | 28-20 | **58.3%** |
 | Summit League | 17-13 | **56.7%** |
+| Mid-Eastern Athletic | 22-17 | **56.4%** |
 | Atlantic Coast | 59-47 | **55.7%** |
-| Mid-Eastern Athletic | 21-17 | **55.3%** |
 | Missouri Valley | 28-23 | **54.9%** |
 | Atlantic 10 | 42-38 | **52.5%** |
 | Ohio Valley | 24-22 | **52.2%** |
@@ -130,26 +130,18 @@ python validation/run_all_backtests.py
 
 #### Combined Statistics
 
-- **Total Predictions**: 1591
+- **Total Predictions**: 1592
 - **Overall Winner Accuracy**: 50.7%
 
-#### 📅 Predictions for Today (2026-11-29)
+#### 📅 Predictions for Today (2026-11-30)
 
 | Matchup | Spread Pick | Total Pick | Confidence |
 |---------|-------------|------------|------------|
-| West Florida Argonauts @ Florida St Seminoles | **HOME** (-24.5) | **UNDER** (152.5) | 56% |
-| Nicholls St Colonels @ Texas State Bobcats | **HOME** (-18.5) | **UNDER** (141.0) | 48% |
-| Rider Broncs @ UConn Huskies | **AWAY** (+43.5) | **UNDER** (138.5) | 59% |
-| Grambling St Tigers @ Southern Miss Golden Eagles | **HOME** (-7.5) | **UNDER** (148.5) | 61% |
-| Queens University Royals @ Houston Cougars | **AWAY** (+36.0) | **UNDER** (155.5) | 71% |
-| Incarnate Word Cardinals @ Grand Canyon Antelopes | **AWAY** (+30.5) | **UNDER** (153.0) | 81% |
-| Lipscomb Bisons @ Ohio State Buckeyes | **AWAY** (+25.0) | **UNDER** (161.5) | 89% |
-| Norfolk St Spartans @ Washington Huskies | **AWAY** (+22.5) | **OVER** (143.5) | 87% |
-| Maryland-Eastern Shore Hawks @ Longwood Lancers | **AWAY** (+14.0) | **OVER** (140.0) | 70% |
-| Hampton Pirates @ American Eagles | **AWAY** (+8.0) | **OVER** (132.5) | 53% |
-| Tarleton State Texans @ Texas Southern Tigers | **HOME** (+4.0) | **UNDER** (151.5) | 58% |
-| Iona Gaels @ Bryant Bulldogs | **HOME** (+1.0) | **OVER** (127.5) | 73% |
-| Florida Gulf Coast Eagles @ New Orleans Privateers | **HOME** (+3.0) | **UNDER** (146.5) | 22% |
+| Montana Grizzlies @ Arizona St Sun Devils | **AWAY** (+22.5) | **OVER** (142.0) | 56% |
+| SE Missouri St Redhawks @ Wichita St Shockers | **AWAY** (+19.5) | **UNDER** (150.0) | 87% |
+| Washington St Cougars @ Murray St Racers | **AWAY** (+10.0) | **OVER** (156.0) | 62% |
+| Lindenwood Lions @ Missouri St Bears | **AWAY** (+8.5) | **OVER** (141.0) | 43% |
+| Montana St Bobcats @ South Dakota Coyotes | **HOME** (+4.5) | **OVER** (146.0) | 13% |
 
 > 📈 *ATS = Against The Spread (with Vegas lines). Updated daily via GitHub Actions.*
 
@@ -159,7 +151,7 @@ python validation/run_all_backtests.py
 
 ### 🏆 Top 25 Team Rankings
 
-*Updated: November 29, 2026*
+*Updated: November 30, 2026*
 
 | Rank | Team | Record | Rating | Off | Def |
 |------|------|--------|--------|-----|-----|
