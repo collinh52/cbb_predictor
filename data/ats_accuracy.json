@@ -1,11 +1,11 @@
 {
   "with_vegas_lines": {
-    "total_predictions": 1592,
-    "spread_correct": 807,
-    "spread_accuracy": 0.5069095477386935,
+    "total_predictions": 1593,
+    "spread_correct": 808,
+    "spread_accuracy": 0.5072190834902699,
     "total_correct": 815,
-    "total_accuracy": 0.5119346733668342,
-    "last_updated": "2026-12-01T00:41:49.752183",
+    "total_accuracy": 0.5116133082234777,
+    "last_updated": "2026-12-01T22:02:09.816495",
     "daily_breakdown": {
       "2026-02-11": {
         "predictions": 51,
@@ -396,6 +396,11 @@
         "predictions": 1,
         "spread_correct": 1,
         "total_correct": 1
+      },
+      "2026-11-30": {
+        "predictions": 1,
+        "spread_correct": 1,
+        "total_correct": 0
       }
     }
   },
@@ -405,20 +410,20 @@
     "implied_spread_accuracy": 0.0,
     "total_correct": 0,
     "total_accuracy": 0.0,
-    "last_updated": "2026-12-01T00:41:49.752192",
+    "last_updated": "2026-12-01T22:02:09.816506",
     "daily_breakdown": {}
   },
   "combined": {
-    "total_predictions": 1592,
-    "straight_up_correct": 807,
-    "straight_up_accuracy": 0.5069095477386935,
-    "last_updated": "2026-12-01T00:41:49.752194"
+    "total_predictions": 1593,
+    "straight_up_correct": 808,
+    "straight_up_accuracy": 0.5072190834902699,
+    "last_updated": "2026-12-01T22:02:09.816507"
   },
   "rolling_7_day": {
     "with_vegas": {
-      "predictions": 20,
-      "spread_correct": 10,
-      "accuracy": 0.5
+      "predictions": 21,
+      "spread_correct": 11,
+      "accuracy": 0.5238095238095238
     },
     "without_vegas": {
       "predictions": 0,
@@ -428,9 +433,9 @@
   },
   "rolling_30_day": {
     "with_vegas": {
-      "predictions": 79,
-      "spread_correct": 43,
-      "accuracy": 0.5443037974683544
+      "predictions": 80,
+      "spread_correct": 44,
+      "accuracy": 0.55
     },
     "without_vegas": {
       "predictions": 0,

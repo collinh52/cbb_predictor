@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 01, 2026 at 12:41 AM
+**Last Updated**: December 01, 2026 at 10:02 PM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.7%25-yellowgreen)
 
@@ -74,10 +74,10 @@ python validation/run_all_backtests.py
 
 | Timeframe | ATS Record | Accuracy |
 |-----------|------------|----------|
-| **Latest** (2026-11-29) | 1-0 | **100.0%** |
-| **Last 7 Days** | 10-10 | **50.0%** |
-| **Last 30 Days** | 43-36 | **54.4%** |
-| **All-Time** | 807-785 | **50.7%** |
+| **Latest** (2026-11-30) | 1-0 | **100.0%** |
+| **Last 7 Days** | 11-10 | **52.4%** |
+| **Last 30 Days** | 44-36 | **55.0%** |
+| **All-Time** | 808-785 | **50.7%** |
 
 **Over/Under Accuracy**: 51.2%
 
@@ -104,17 +104,17 @@ python validation/run_all_backtests.py
 | Mid-Eastern Athletic | 22-17 | **56.4%** |
 | Atlantic Coast | 59-47 | **55.7%** |
 | Missouri Valley | 28-23 | **54.9%** |
+| Ohio Valley | 25-22 | **53.2%** |
 | Atlantic 10 | 42-38 | **52.5%** |
-| Ohio Valley | 24-22 | **52.2%** |
 | Southwestern Athletic | 26-24 | **52.0%** |
 | Big 12 | 56-52 | **51.9%** |
 | Big East | 33-32 | **50.8%** |
 | Mid-American | 31-31 | **50.0%** |
 | America East | 19-19 | **50.0%** |
+| Conference USA | 27-28 | **49.1%** |
 | Big West | 25-26 | **49.0%** |
 | Southland | 20-21 | **48.8%** |
 | Southeastern | 59-62 | **48.8%** |
-| Conference USA | 26-28 | **48.1%** |
 | Metro | 24-26 | **48.0%** |
 | Northeast | 14-17 | **45.2%** |
 | Sun Belt | 26-32 | **44.8%** |
@@ -130,7 +130,7 @@ python validation/run_all_backtests.py
 
 #### Combined Statistics
 
-- **Total Predictions**: 1592
+- **Total Predictions**: 1593
 - **Overall Winner Accuracy**: 50.7%
 
 #### 📅 Predictions for Today (2026-12-01)
