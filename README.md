@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 04, 2026 at 08:07 PM
+**Last Updated**: December 05, 2026 at 12:46 PM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.7%25-yellowgreen)
 
@@ -74,20 +74,20 @@ python validation/run_all_backtests.py
 
 | Timeframe | ATS Record | Accuracy |
 |-----------|------------|----------|
-| **Latest** (2026-12-03) | 2-6 | **25.0%** |
-| **Last 7 Days** | 22-19 | **53.7%** |
-| **Last 30 Days** | 55-42 | **56.7%** |
-| **All-Time** | 822-798 | **50.7%** |
+| **Latest** (2026-12-04) | 2-4 | **33.3%** |
+| **Last 7 Days** | 19-20 | **48.7%** |
+| **Last 30 Days** | 57-46 | **55.3%** |
+| **All-Time** | 824-802 | **50.7%** |
 
-**Over/Under Accuracy**: 51.5%
+**Over/Under Accuracy**: 51.7%
 
 #### 🎯 Accuracy by Confidence (ATS)
 
 | Confidence | Record | Accuracy |
 |------------|--------|----------|
-| **50%+** | 282-267 | **51.4%** |
-| **60%+** | 136-115 | **54.2%** |
-| **70%+** | 50-41 | **54.9%** |
+| **50%+** | 282-269 | **51.2%** |
+| **60%+** | 136-117 | **53.8%** |
+| **70%+** | 50-42 | **54.3%** |
 | **80%+** | 16-14 | **53.3%** |
 
 #### 🏀 ATS Accuracy by Conference
@@ -112,52 +112,49 @@ python validation/run_all_backtests.py
 | Big East | 33-32 | **50.8%** |
 | America East | 19-19 | **50.0%** |
 | Conference USA | 27-28 | **49.1%** |
-| Metro | 25-26 | **49.0%** |
 | Southland | 20-21 | **48.8%** |
 | Southeastern | 59-62 | **48.8%** |
+| Metro | 27-29 | **48.2%** |
 | Big West | 26-28 | **48.1%** |
 | Big Ten | 58-68 | **46.0%** |
 | Sun Belt | 26-32 | **44.8%** |
 | Atlantic Sun | 25-32 | **43.9%** |
-| Northeast | 14-18 | **43.8%** |
 | Horizon League | 19-25 | **43.2%** |
+| Northeast | 14-19 | **42.4%** |
 | Coastal Athletic Association | 24-33 | **42.1%** |
-| Ivy League | 11-16 | **40.7%** |
 | Big Sky | 21-32 | **39.6%** |
+| Ivy League | 11-17 | **39.3%** |
 | American | 25-42 | **37.3%** |
 
 > *A game counts for a conference if either team is a member.*
 
 #### Combined Statistics
 
-- **Total Predictions**: 1620
+- **Total Predictions**: 1626
 - **Overall Winner Accuracy**: 50.7%
 
-#### 📅 Predictions for Today (2026-12-04)
+#### 📅 Predictions for Today (2026-12-05)
 
 | Matchup | Spread Pick | Total Pick | Confidence |
 |---------|-------------|------------|------------|
-| Harvard Crimson @ Duke Blue Devils | **AWAY** (+32.0) | **UNDER** (141.0) | 87% |
-| Tennessee St Tigers @ Grambling St Tigers | **AWAY** (-7.5) | **UNDER** (154.0) | 65% |
-| Wagner Seahawks @ High Point Panthers | **AWAY** (+26.5) | **OVER** (138.0) | 71% |
-| Sam Houston St Bearkats @ Rice Owls | **HOME** (+1.0) | **UNDER** (156.0) | 87% |
-| Manhattan Jaspers @ Fairfield Stags | **HOME** (-8.0) | **OVER** (143.5) | 46% |
-| UConn Huskies @ Illinois Fighting Illini | **HOME** (-3.5) | **UNDER** (163.5) | 87% |
-| Brown Bears @ Bryant Bulldogs | **HOME** (-2.0) | **OVER** (136.5) | 43% |
-| Florida A&M Rattlers @ Norfolk St Spartans | **AWAY** (+7.0) | **OVER** (136.0) | 78% |
-| Quinnipiac Bobcats @ Iona Gaels | **HOME** (-4.0) | **OVER** (133.0) | 68% |
-| Bradley Braves @ North Texas Mean Green | **AWAY** (+9.0) | **OVER** (131.5) | 73% |
-| Merrimack Warriors @ Siena Saints | **HOME** (-4.0) | **UNDER** (152.0) | 78% |
-| Louisville Cardinals @ Michigan Wolverines | **HOME** (+3.5) | **UNDER** (164.5) | 68% |
-| Nebraska Cornhuskers @ Creighton Bluejays | **AWAY** (-1.5) | **UNDER** (156.5) | 69% |
-| Sacred Heart Pioneers @ Marist Red Foxes | **HOME** (-2.5) | **UNDER** (142.5) | 37% |
-| Hawai'i Rainbow Warriors @ Loyola Marymount Lions | **AWAY** (+3.5) | **UNDER** (144.5) | 39% |
-| Lafayette Leopards @ Fairleigh Dickinson Knights | **HOME** (+1.0) | **UNDER** (138.0) | 33% |
-| Arizona Wildcats @ St. John's Red Storm | **AWAY** (+2.5) | **UNDER** (166.5) | 66% |
-| Columbia Lions @ New Haven Chargers | **HOME** (+8.0) | **UNDER** (129.0) | 16% |
-| Rider Broncs @ Canisius Golden Griffins | **AWAY** (+3.0) | **UNDER** (139.0) | 27% |
-| Kansas St Wildcats @ Seton Hall Pirates | **AWAY** (+7.5) | **UNDER** (145.5) | 25% |
-| Mt. St. Mary's Mountaineers @ Niagara Purple Eagles | **AWAY** (+2.0) | **UNDER** (145.0) | 45% |
+| Purdue Boilermakers @ Iowa State Cyclones | **HOME** (-6.5) | **OVER** (141.5) | 48% |
+| Gonzaga Bulldogs @ UCLA Bruins | **HOME** (-1.5) | **UNDER** (152.5) | 48% |
+| Arizona St Sun Devils @ Oklahoma Sooners | **HOME** | - | 50% |
+| Dayton Flyers @ Florida St Seminoles | **HOME** | - | 50% |
+| Providence Friars @ Rhode Island Rams | **HOME** | - | 50% |
+| Wisconsin Badgers @ Marquette Golden Eagles | **AWAY** | - | 50% |
+| TCU Horned Frogs @ Notre Dame Fighting Irish | **HOME** | - | 50% |
+| Washington Huskies @ Utah Utes | **HOME** | - | 50% |
+| Saint Mary's Gaels @ Oklahoma St Cowboys | **HOME** | - | 50% |
+| USC Trojans @ Oregon Ducks | **HOME** | - | 50% |
+| UNLV Rebels @ San Diego St Aztecs | **HOME** | - | 50% |
+| Virginia Tech Hokies @ West Virginia Mountaineers | **HOME** | - | 50% |
+| Texas State Bobcats @ Houston Cougars | **HOME** | - | 50% |
+| Boise State Broncos @ Wichita St Shockers | **HOME** | - | 50% |
+| Xavier Musketeers @ Cincinnati Bearcats | **HOME** | - | 50% |
+| Santa Clara Broncos @ Grand Canyon Antelopes | **HOME** | - | 50% |
+| Seattle Redhawks @ San José St Spartans | **HOME** | - | 50% |
+| Colorado St Rams @ Colorado Buffaloes | **HOME** | - | 50% |
 
 > 📈 *ATS = Against The Spread (with Vegas lines). Updated daily via GitHub Actions.*
 
@@ -167,7 +164,7 @@ python validation/run_all_backtests.py
 
 ### 🏆 Top 25 Team Rankings
 
-*Updated: December 04, 2026*
+*Updated: December 05, 2026*
 
 | Rank | Team | Record | Rating | Off | Def |
 |------|------|--------|--------|-----|-----|
