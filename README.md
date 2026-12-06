@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 06, 2026 at 12:44 PM
+**Last Updated**: December 06, 2026 at 07:43 PM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.4%25-yellowgreen)
 
@@ -137,9 +137,13 @@ python validation/run_all_backtests.py
 
 | Matchup | Spread Pick | Total Pick | Confidence |
 |---------|-------------|------------|------------|
+| Arkansas-Pine Bluff Golden Lions @ Texas A&M Aggies | **AWAY** (+49.0) | **UNDER** (169.5) | 79% |
 | Vanderbilt Commodores @ California Golden Bears | **HOME** (+9.5) | **OVER** (150.0) | 54% |
 | Tulsa Golden Hurricane @ Missouri St Bears | **HOME** (+10.0) | **OVER** (141.0) | 75% |
+| Miss Valley St Delta Devils @ North Texas Mean Green | **AWAY** (+23.0) | **UNDER** (141.5) | 48% |
 | NC State Wolfpack @ Tennessee Volunteers | **AWAY** (+4.5) | **OVER** (146.5) | 43% |
+| Longwood Lancers @ James Madison Dukes | **AWAY** (+9.5) | **UNDER** (159.0) | 49% |
+| Brown Bears @ Central Connecticut St Blue Devils | **HOME** (+4.5) | **OVER** (131.0) | 28% |
 
 > 📈 *ATS = Against The Spread (with Vegas lines). Updated daily via GitHub Actions.*
 
