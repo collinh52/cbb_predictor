@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 06, 2026 at 07:43 PM
+**Last Updated**: December 07, 2026 at 02:23 PM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.4%25-yellowgreen)
 
@@ -75,8 +75,8 @@ python validation/run_all_backtests.py
 | Timeframe | ATS Record | Accuracy |
 |-----------|------------|----------|
 | **Latest** (2026-12-05) | 8-17 | **32.0%** |
-| **Last 7 Days** | 26-34 | **43.3%** |
-| **Last 30 Days** | 63-62 | **50.4%** |
+| **Last 7 Days** | 25-34 | **42.4%** |
+| **Last 30 Days** | 60-62 | **49.2%** |
 | **All-Time** | 832-819 | **50.4%** |
 
 **Over/Under Accuracy**: 51.7%
@@ -133,17 +133,12 @@ python validation/run_all_backtests.py
 - **Total Predictions**: 1651
 - **Overall Winner Accuracy**: 50.4%
 
-#### 📅 Predictions for Today (2026-12-06)
+#### 📅 Predictions for Today (2026-12-07)
 
 | Matchup | Spread Pick | Total Pick | Confidence |
 |---------|-------------|------------|------------|
-| Arkansas-Pine Bluff Golden Lions @ Texas A&M Aggies | **AWAY** (+49.0) | **UNDER** (169.5) | 79% |
-| Vanderbilt Commodores @ California Golden Bears | **HOME** (+9.5) | **OVER** (150.0) | 54% |
-| Tulsa Golden Hurricane @ Missouri St Bears | **HOME** (+10.0) | **OVER** (141.0) | 75% |
-| Miss Valley St Delta Devils @ North Texas Mean Green | **AWAY** (+23.0) | **UNDER** (141.5) | 48% |
-| NC State Wolfpack @ Tennessee Volunteers | **AWAY** (+4.5) | **OVER** (146.5) | 43% |
-| Longwood Lancers @ James Madison Dukes | **AWAY** (+9.5) | **UNDER** (159.0) | 49% |
-| Brown Bears @ Central Connecticut St Blue Devils | **HOME** (+4.5) | **OVER** (131.0) | 28% |
+| William & Mary Tribe @ Ole Miss Rebels | **AWAY** (+24.0) | **OVER** (156.0) | 52% |
+| Indiana Hoosiers @ Iowa Hawkeyes | **AWAY** (+3.5) | **UNDER** (139.5) | 31% |
 
 > 📈 *ATS = Against The Spread (with Vegas lines). Updated daily via GitHub Actions.*
 
@@ -153,7 +148,7 @@ python validation/run_all_backtests.py
 
 ### 🏆 Top 25 Team Rankings
 
-*Updated: December 06, 2026*
+*Updated: December 07, 2026*
 
 | Rank | Team | Record | Rating | Off | Def |
 |------|------|--------|--------|-----|-----|
