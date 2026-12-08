@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 08, 2026 at 03:00 PM
+**Last Updated**: December 08, 2026 at 10:52 PM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.4%25-yellowgreen)
 
@@ -148,11 +148,14 @@ python validation/run_all_backtests.py
 | Denver Pioneers @ UMKC Kangaroos | **AWAY** (+2.5) | **OVER** (141.0) | 85% |
 | Northwestern St Demons @ Grand Canyon Antelopes | **AWAY** (+25.5) | **UNDER** (143.0) | 90% |
 | Bryant Bulldogs @ Kentucky Wildcats | **AWAY** (+26.0) | **OVER** (143.0) | 54% |
+| Denver Pioneers @ Sam Houston St Bearkats | **AWAY** (+7.5) | **OVER** (147.5) | 69% |
 | Morgan St Bears @ George Mason Patriots | **AWAY** (+32.0) | **UNDER** (140.0) | 57% |
 | Maine Black Bears @ DePaul Blue Demons | **AWAY** (+29.0) | **UNDER** (129.5) | 72% |
+| Eastern Illinois Panthers @ UMKC Kangaroos | **AWAY** (+11.0) | **UNDER** (143.0) | 64% |
 | Hampton Pirates @ Wake Forest Demon Deacons | **AWAY** (+23.5) | **OVER** (142.0) | 66% |
 | Alabama St Hornets @ TCU Horned Frogs | **AWAY** (+31.0) | **UNDER** (150.0) | 72% |
 | Mercer Bears @ Arizona St Sun Devils | **AWAY** (+19.5) | **UNDER** (151.5) | 48% |
+| Rider Broncs @ Georgetown Hoyas | **AWAY** (+27.0) | **UNDER** (148.0) | 80% |
 | Alabama St Hornets @ Oklahoma Sooners | **AWAY** (+23.5) | **OVER** (137.0) | 79% |
 | Southern Utah Thunderbirds @ Washington Huskies | **AWAY** (+19.5) | **OVER** (150.5) | 65% |
 | UTSA Roadrunners @ SMU Mustangs | **AWAY** (+19.5) | **UNDER** (158.0) | 60% |
@@ -168,19 +171,23 @@ python validation/run_all_backtests.py
 | Queens University Royals @ Colorado St Rams | **AWAY** (+12.0) | **UNDER** (165.0) | 75% |
 | Albany Great Danes @ Cornell Big Red | **AWAY** (+9.5) | **OVER** (158.5) | 47% |
 | Illinois Fighting Illini @ Minnesota Golden Gophers | **HOME** (+11.5) | **UNDER** (158.5) | 82% |
+| Georgia Southern Eagles @ Wofford Terriers | **AWAY** (+6.0) | **UNDER** (164.5) | 52% |
 | South Dakota Coyotes @ Montana Grizzlies | **HOME** (-3.5) | **OVER** (146.0) | 37% |
 | Hofstra Pride @ Columbia Lions | **AWAY** (+6.5) | **UNDER** (136.0) | 38% |
 | UT Rio Grande Valley Vaqueros @ Texas State Bobcats | **AWAY** (+12.0) | **OVER** (140.5) | 43% |
 | USC Trojans @ San Diego Toreros | **HOME** (+10.5) | **OVER** (149.5) | 47% |
+| Michigan Wolverines @ Rutgers Scarlet Knights | **HOME** (+4.5) | **UNDER** (162.0) | 61% |
 | Purdue Boilermakers @ Wisconsin Badgers | **HOME** (-2.0) | **OVER** (140.5) | 63% |
 | Loyola (MD) Greyhounds @ Manhattan Jaspers | **AWAY** (+5.5) | **OVER** (144.5) | 50% |
 | Evansville Purple Aces @ Ball State Cardinals | **HOME** (-2.5) | **UNDER** (138.5) | 41% |
+| Washington St Cougars @ Weber State Wildcats | **HOME** (+7.5) | **UNDER** (159.5) | 28% |
 | Nebraska Cornhuskers @ Penn State Nittany Lions | **HOME** (+8.0) | **UNDER** (152.0) | 58% |
 | Green Bay Phoenix @ Bradley Braves | **HOME** (-1.5) | **OVER** (133.0) | 61% |
 | Binghamton Bearcats @ Delaware St Hornets | **HOME** (+1.0) | **UNDER** (135.5) | 24% |
 | Belmont Bruins @ UAB Blazers | **AWAY** (+5.0) | **OVER** (149.0) | 44% |
 | La Salle Explorers @ Monmouth Hawks | **AWAY** (+1.0) | **UNDER** (148.0) | 25% |
 | North Dakota St Bison @ Idaho Vandals | **AWAY** (+1.0) | **UNDER** (150.0) | 40% |
+| West Virginia Mountaineers @ Pittsburgh Panthers | **HOME** (+1.0) | **UNDER** (136.5) | 42% |
 
 > 📈 *ATS = Against The Spread (with Vegas lines). Updated daily via GitHub Actions.*
 
