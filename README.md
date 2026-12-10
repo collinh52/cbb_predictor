@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 09, 2026 at 05:29 PM
+**Last Updated**: December 10, 2026 at 02:02 AM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.3%25-yellowgreen)
 
@@ -75,8 +75,8 @@ python validation/run_all_backtests.py
 | Timeframe | ATS Record | Accuracy |
 |-----------|------------|----------|
 | **Latest** (2026-12-08) | 2-4 | **33.3%** |
-| **Last 7 Days** | 23-36 | **39.0%** |
-| **Last 30 Days** | 61-64 | **48.8%** |
+| **Last 7 Days** | 14-31 | **31.1%** |
+| **Last 30 Days** | 60-62 | **49.2%** |
 | **All-Time** | 834-823 | **50.3%** |
 
 **Over/Under Accuracy**: 51.7%
@@ -133,32 +133,27 @@ python validation/run_all_backtests.py
 - **Total Predictions**: 1657
 - **Overall Winner Accuracy**: 50.3%
 
-#### 📅 Predictions for Today (2026-12-09)
+#### 📅 Predictions for Today (2026-12-10)
 
 | Matchup | Spread Pick | Total Pick | Confidence |
 |---------|-------------|------------|------------|
-| New Mexico St Aggies @ Saint Mary's Gaels | **AWAY** (+18.5) | **UNDER** (144.0) | 70% |
-| Fort Wayne Mastodons @ Xavier Musketeers | **AWAY** (+26.0) | **UNDER** (156.5) | 57% |
-| Loyola Marymount Lions @ Nevada Wolf Pack | **AWAY** (+14.0) | **UNDER** (147.0) | 78% |
-| Campbell Fighting Camels @ Davidson Wildcats | **AWAY** (+11.5) | **OVER** (141.5) | 50% |
-| Northeastern Huskies @ Boston College Eagles | **AWAY** (+14.0) | **OVER** (142.5) | 53% |
-| Cal Baptist Lancers @ Utah Utes | **AWAY** (+14.0) | **UNDER** (135.0) | 45% |
-| Coastal Carolina Chanticleers @ East Carolina Pirates | **HOME** (-6.5) | **OVER** (146.5) | 53% |
-| Robert Morris Colonials @ Duquesne Dukes | **AWAY** (+10.5) | **OVER** (133.0) | 57% |
-| The Citadel Bulldogs @ Georgia Tech Yellow Jackets | **AWAY** (+15.0) | **UNDER** (156.0) | 57% |
-| SE Missouri St Redhawks @ Southern Illinois Salukis | **AWAY** (+11.5) | **UNDER** (157.0) | 82% |
-| Utah State Aggies @ BYU Cougars | **AWAY** (+5.5) | **UNDER** (163.5) | 53% |
-| Eastern Michigan Eagles @ Toledo Rockets | **HOME** (-3.0) | **OVER** (142.0) | 30% |
-| CSU Northridge Matadors @ Fresno St Bulldogs | **HOME** (-2.0) | **UNDER** (163.0) | 58% |
-| North Dakota Fighting Hawks @ SIU-Edwardsville Cougars | **HOME** (-3.5) | **UNDER** (141.0) | 52% |
-| Michigan St Spartans @ Maryland Terrapins | **HOME** (+3.0) | **UNDER** (145.5) | 36% |
-| St. Bonaventure Bonnies @ Siena Saints | **HOME** (+2.0) | **UNDER** (163.0) | 57% |
-| Kennesaw St Owls @ Georgia St Panthers | **AWAY** (-1.0) | **OVER** (152.5) | 11% |
-| Kent State Golden Flashes @ Central Michigan Chippewas | **HOME** (+4.0) | **OVER** (152.0) | 18% |
-| Tenn-Martin Skyhawks @ North Alabama Lions | **HOME** (+4.0) | **UNDER** (147.0) | 51% |
-| NJIT Highlanders @ New Haven Chargers | **AWAY** (+3.5) | **UNDER** (131.5) | 18% |
-| James Madison Dukes @ North Carolina A&T Aggies | **HOME** (+4.5) | **OVER** (145.0) | 22% |
-| Western Michigan Broncos @ Massachusetts Minutemen | **AWAY** (+2.0) | **OVER** (144.0) | 38% |
+| Incarnate Word Cardinals @ Gonzaga Bulldogs | **AWAY** (+36.0) | **UNDER** (150.5) | 77% |
+| Nicholls St Colonels @ Rice Owls | **HOME** (-11.5) | **UNDER** (146.5) | 63% |
+| Maryland-Eastern Shore Hawks @ Virginia Tech Hokies | **AWAY** (+36.0) | **OVER** (132.0) | 85% |
+| UNC Asheville Bulldogs @ St. Thomas (MN) Tommies | **AWAY** (+11.5) | **UNDER** (151.0) | 86% |
+| Southern Miss Golden Eagles @ McNeese Cowboys | **HOME** (-11.5) | **UNDER** (152.5) | 75% |
+| SE Louisiana Lions @ California Golden Bears | **AWAY** (+20.5) | **UNDER** (143.5) | 55% |
+| Long Beach St 49ers @ Illinois St Redbirds | **AWAY** (+14.0) | **OVER** (141.0) | 59% |
+| Prairie View Panthers @ Pepperdine Waves | **AWAY** (+19.5) | **OVER** (144.5) | 56% |
+| Loyola (Chi) Ramblers @ Howard Bison | **HOME** (+2.5) | **UNDER** (145.5) | 65% |
+| Lamar Cardinals @ Portland Pilots | **HOME** (-1.5) | **UNDER** (160.5) | 85% |
+| Bryant Bulldogs @ Fordham Rams | **AWAY** (+13.0) | **UNDER** (138.0) | 61% |
+| Mt. St. Mary's Mountaineers @ Coppin St Eagles | **HOME** (+1.5) | **UNDER** (134.5) | 29% |
+| Iowa State Cyclones @ Iowa Hawkeyes | **AWAY** (-1.5) | **UNDER** (134.0) | 25% |
+| Vermont Catamounts @ Merrimack Warriors | **AWAY** (+4.5) | **OVER** (126.0) | 20% |
+| William & Mary Tribe @ Delaware Blue Hens | **HOME** (+0.0) | **OVER** (154.0) | 12% |
+| Air Force Falcons @ Austin Peay Governors | **AWAY** (+6.5) | **UNDER** (165.0) | 48% |
+| CSU Fullerton Titans @ Idaho State Bengals | **HOME** (+1.0) | **UNDER** (167.0) | 35% |
 
 > 📈 *ATS = Against The Spread (with Vegas lines). Updated daily via GitHub Actions.*
 
@@ -168,7 +163,7 @@ python validation/run_all_backtests.py
 
 ### 🏆 Top 25 Team Rankings
 
-*Updated: December 09, 2026*
+*Updated: December 10, 2026*
 
 | Rank | Team | Record | Rating | Off | Def |
 |------|------|--------|--------|-----|-----|
