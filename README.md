@@ -66,18 +66,18 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 10, 2026 at 02:02 AM
+**Last Updated**: December 10, 2026 at 07:01 PM
 
-![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.3%25-yellowgreen)
+![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.4%25-yellowgreen)
 
 #### 🏆 Rolling ATS Performance
 
 | Timeframe | ATS Record | Accuracy |
 |-----------|------------|----------|
-| **Latest** (2026-12-08) | 2-4 | **33.3%** |
-| **Last 7 Days** | 14-31 | **31.1%** |
-| **Last 30 Days** | 60-62 | **49.2%** |
-| **All-Time** | 834-823 | **50.3%** |
+| **Latest** (2026-12-09) | 3-0 | **100.0%** |
+| **Last 7 Days** | 17-31 | **35.4%** |
+| **Last 30 Days** | 63-62 | **50.4%** |
+| **All-Time** | 836-824 | **50.4%** |
 
 **Over/Under Accuracy**: 51.7%
 
@@ -96,7 +96,7 @@ python validation/run_all_backtests.py
 |------------|--------|----------|
 | Big South | 28-9 | **75.7%** |
 | Mountain West | 48-29 | **62.3%** |
-| United Athletic | 22-15 | **59.5%** |
+| United Athletic | 23-15 | **60.5%** |
 | Southern | 26-18 | **59.1%** |
 | Patriot League | 17-12 | **58.6%** |
 | West Coast | 29-21 | **58.0%** |
@@ -106,10 +106,10 @@ python validation/run_all_backtests.py
 | Ohio Valley | 26-23 | **53.1%** |
 | Atlantic 10 | 44-39 | **53.0%** |
 | Missouri Valley | 28-25 | **52.8%** |
+| Mid-American | 38-35 | **52.1%** |
 | Southwestern Athletic | 26-24 | **52.0%** |
-| Big 12 | 56-53 | **51.4%** |
+| Big 12 | 57-53 | **51.8%** |
 | Big East | 33-32 | **50.8%** |
-| Mid-American | 36-35 | **50.7%** |
 | America East | 19-19 | **50.0%** |
 | Southland | 23-23 | **50.0%** |
 | Southeastern | 59-62 | **48.8%** |
@@ -130,8 +130,8 @@ python validation/run_all_backtests.py
 
 #### Combined Statistics
 
-- **Total Predictions**: 1657
-- **Overall Winner Accuracy**: 50.3%
+- **Total Predictions**: 1660
+- **Overall Winner Accuracy**: 50.4%
 
 #### 📅 Predictions for Today (2026-12-10)
 
