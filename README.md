@@ -66,29 +66,29 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 11, 2026 at 05:04 AM
+**Last Updated**: December 11, 2026 at 08:16 PM
 
-![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.4%25-yellowgreen)
+![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.5%25-yellowgreen)
 
 #### 🏆 Rolling ATS Performance
 
 | Timeframe | ATS Record | Accuracy |
 |-----------|------------|----------|
-| **Latest** (2026-12-09) | 3-0 | **100.0%** |
-| **Last 7 Days** | 15-25 | **37.5%** |
-| **Last 30 Days** | 61-61 | **50.0%** |
-| **All-Time** | 836-824 | **50.4%** |
+| **Latest** (2026-12-10) | 1-0 | **100.0%** |
+| **Last 7 Days** | 16-25 | **39.0%** |
+| **Last 30 Days** | 62-61 | **50.4%** |
+| **All-Time** | 838-823 | **50.5%** |
 
-**Over/Under Accuracy**: 51.7%
+**Over/Under Accuracy**: 51.8%
 
 #### 🎯 Accuracy by Confidence (ATS)
 
 | Confidence | Record | Accuracy |
 |------------|--------|----------|
-| **50%+** | 289-278 | **51.0%** |
-| **60%+** | 141-124 | **53.2%** |
-| **70%+** | 54-45 | **54.5%** |
-| **80%+** | 20-15 | **57.1%** |
+| **50%+** | 290-278 | **51.1%** |
+| **60%+** | 142-124 | **53.4%** |
+| **70%+** | 55-45 | **55.0%** |
+| **80%+** | 21-15 | **58.3%** |
 
 #### 🏀 ATS Accuracy by Conference
 
@@ -101,8 +101,8 @@ python validation/run_all_backtests.py
 | Patriot League | 17-12 | **58.6%** |
 | West Coast | 29-21 | **58.0%** |
 | Summit League | 17-13 | **56.7%** |
-| Atlantic Coast | 59-48 | **55.1%** |
-| Mid-Eastern Athletic | 22-19 | **53.7%** |
+| Atlantic Coast | 60-48 | **55.6%** |
+| Mid-Eastern Athletic | 23-19 | **54.8%** |
 | Ohio Valley | 26-23 | **53.1%** |
 | Atlantic 10 | 44-39 | **53.0%** |
 | Missouri Valley | 28-25 | **52.8%** |
@@ -130,8 +130,8 @@ python validation/run_all_backtests.py
 
 #### Combined Statistics
 
-- **Total Predictions**: 1660
-- **Overall Winner Accuracy**: 50.4%
+- **Total Predictions**: 1661
+- **Overall Winner Accuracy**: 50.5%
 
 #### 📅 Predictions for Today (2026-12-11)
 
