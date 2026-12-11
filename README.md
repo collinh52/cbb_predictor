@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 10, 2026 at 07:01 PM
+**Last Updated**: December 11, 2026 at 05:04 AM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.4%25-yellowgreen)
 
@@ -75,8 +75,8 @@ python validation/run_all_backtests.py
 | Timeframe | ATS Record | Accuracy |
 |-----------|------------|----------|
 | **Latest** (2026-12-09) | 3-0 | **100.0%** |
-| **Last 7 Days** | 17-31 | **35.4%** |
-| **Last 30 Days** | 63-62 | **50.4%** |
+| **Last 7 Days** | 15-25 | **37.5%** |
+| **Last 30 Days** | 61-61 | **50.0%** |
 | **All-Time** | 836-824 | **50.4%** |
 
 **Over/Under Accuracy**: 51.7%
@@ -133,27 +133,27 @@ python validation/run_all_backtests.py
 - **Total Predictions**: 1660
 - **Overall Winner Accuracy**: 50.4%
 
-#### 📅 Predictions for Today (2026-12-10)
+#### 📅 Predictions for Today (2026-12-11)
 
 | Matchup | Spread Pick | Total Pick | Confidence |
 |---------|-------------|------------|------------|
-| Incarnate Word Cardinals @ Gonzaga Bulldogs | **AWAY** (+36.0) | **UNDER** (150.5) | 77% |
-| Nicholls St Colonels @ Rice Owls | **HOME** (-11.5) | **UNDER** (146.5) | 63% |
-| Maryland-Eastern Shore Hawks @ Virginia Tech Hokies | **AWAY** (+36.0) | **OVER** (132.0) | 85% |
-| UNC Asheville Bulldogs @ St. Thomas (MN) Tommies | **AWAY** (+11.5) | **UNDER** (151.0) | 86% |
-| Southern Miss Golden Eagles @ McNeese Cowboys | **HOME** (-11.5) | **UNDER** (152.5) | 75% |
-| SE Louisiana Lions @ California Golden Bears | **AWAY** (+20.5) | **UNDER** (143.5) | 55% |
-| Long Beach St 49ers @ Illinois St Redbirds | **AWAY** (+14.0) | **OVER** (141.0) | 59% |
-| Prairie View Panthers @ Pepperdine Waves | **AWAY** (+19.5) | **OVER** (144.5) | 56% |
-| Loyola (Chi) Ramblers @ Howard Bison | **HOME** (+2.5) | **UNDER** (145.5) | 65% |
-| Lamar Cardinals @ Portland Pilots | **HOME** (-1.5) | **UNDER** (160.5) | 85% |
-| Bryant Bulldogs @ Fordham Rams | **AWAY** (+13.0) | **UNDER** (138.0) | 61% |
-| Mt. St. Mary's Mountaineers @ Coppin St Eagles | **HOME** (+1.5) | **UNDER** (134.5) | 29% |
-| Iowa State Cyclones @ Iowa Hawkeyes | **AWAY** (-1.5) | **UNDER** (134.0) | 25% |
-| Vermont Catamounts @ Merrimack Warriors | **AWAY** (+4.5) | **OVER** (126.0) | 20% |
-| William & Mary Tribe @ Delaware Blue Hens | **HOME** (+0.0) | **OVER** (154.0) | 12% |
-| Air Force Falcons @ Austin Peay Governors | **AWAY** (+6.5) | **UNDER** (165.0) | 48% |
-| CSU Fullerton Titans @ Idaho State Bengals | **HOME** (+1.0) | **UNDER** (167.0) | 35% |
+| UNC Greensboro Spartans @ NC State Wolfpack | **AWAY** (+24.0) | **OVER** (150.0) | 91% |
+| Montana St Bobcats @ San Diego St Aztecs | **HOME** (-14.0) | **UNDER** (146.5) | 68% |
+| Lamar Cardinals @ Oregon St Beavers | **AWAY** (+13.0) | **UNDER** (165.5) | 95% |
+| North Carolina Central Eagles @ Drake Bulldogs | **AWAY** (+17.0) | **OVER** (138.5) | 63% |
+| Prairie View Panthers @ San Diego Toreros | **AWAY** (+17.5) | **OVER** (140.5) | 54% |
+| Northern Iowa Panthers @ UC Irvine Anteaters | **AWAY** (+11.5) | **UNDER** (145.5) | 83% |
+| Army Knights @ Columbia Lions | **AWAY** (+10.5) | **OVER** (137.5) | 75% |
+| Miami Hurricanes @ Texas Longhorns | **HOME** (-1.5) | **UNDER** (153.5) | 35% |
+| Tennessee St Tigers @ Western Illinois Leathernecks | **HOME** (+12.0) | **OVER** (143.5) | 48% |
+| Denver Pioneers @ UTSA Roadrunners | **HOME** (-2.5) | **OVER** (146.5) | 66% |
+| South Carolina St Bulldogs @ Northern Kentucky Norse | **AWAY** (+9.0) | **UNDER** (147.5) | 34% |
+| Tennessee Volunteers @ Purdue Boilermakers | **HOME** (+1.5) | **OVER** (135.5) | 43% |
+| Wyoming Cowboys @ Colorado St Rams | **HOME** (+0.0) | **UNDER** (149.0) | 53% |
+| Louisville Cardinals @ Kentucky Wildcats | **HOME** (+1.5) | **UNDER** (154.5) | 36% |
+| Wichita St Shockers @ Kansas St Wildcats | **HOME** (+6.5) | **UNDER** (155.0) | 25% |
+| Grand Canyon Antelopes @ Memphis Tigers | **AWAY** (+1.5) | **UNDER** (160.0) | 43% |
+| St. John's Red Storm @ Alabama Crimson Tide | **HOME** (+4.5) | **UNDER** (172.5) | 37% |
 
 > 📈 *ATS = Against The Spread (with Vegas lines). Updated daily via GitHub Actions.*
 
@@ -163,7 +163,7 @@ python validation/run_all_backtests.py
 
 ### 🏆 Top 25 Team Rankings
 
-*Updated: December 10, 2026*
+*Updated: December 11, 2026*
 
 | Rank | Team | Record | Rating | Off | Def |
 |------|------|--------|--------|-----|-----|
