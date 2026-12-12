@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 12, 2026 at 04:52 AM
+**Last Updated**: December 12, 2026 at 07:03 PM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.5%25-yellowgreen)
 
@@ -74,39 +74,39 @@ python validation/run_all_backtests.py
 
 | Timeframe | ATS Record | Accuracy |
 |-----------|------------|----------|
-| **Latest** (2026-12-10) | 1-0 | **100.0%** |
-| **Last 7 Days** | 14-21 | **40.0%** |
-| **Last 30 Days** | 62-60 | **50.8%** |
-| **All-Time** | 838-823 | **50.5%** |
+| **Latest** (2026-12-11) | 2-2 | **50.0%** |
+| **Last 7 Days** | 16-23 | **41.0%** |
+| **Last 30 Days** | 64-62 | **50.8%** |
+| **All-Time** | 839-826 | **50.5%** |
 
-**Over/Under Accuracy**: 51.8%
+**Over/Under Accuracy**: 51.9%
 
 #### 🎯 Accuracy by Confidence (ATS)
 
 | Confidence | Record | Accuracy |
 |------------|--------|----------|
-| **50%+** | 290-278 | **51.1%** |
-| **60%+** | 142-124 | **53.4%** |
-| **70%+** | 55-45 | **55.0%** |
-| **80%+** | 21-15 | **58.3%** |
+| **50%+** | 292-279 | **51.1%** |
+| **60%+** | 143-125 | **53.4%** |
+| **70%+** | 56-46 | **54.9%** |
+| **80%+** | 22-16 | **57.9%** |
 
 #### 🏀 ATS Accuracy by Conference
 
 | Conference | Record | Accuracy |
 |------------|--------|----------|
 | Big South | 28-9 | **75.7%** |
-| Mountain West | 48-29 | **62.3%** |
+| Mountain West | 49-29 | **62.8%** |
 | United Athletic | 23-15 | **60.5%** |
-| Southern | 26-18 | **59.1%** |
 | Patriot League | 17-12 | **58.6%** |
 | West Coast | 29-21 | **58.0%** |
+| Southern | 26-19 | **57.8%** |
 | Summit League | 17-13 | **56.7%** |
-| Atlantic Coast | 60-48 | **55.6%** |
+| Atlantic Coast | 60-49 | **55.0%** |
 | Mid-Eastern Athletic | 23-19 | **54.8%** |
-| Ohio Valley | 26-23 | **53.1%** |
+| Missouri Valley | 29-25 | **53.7%** |
 | Atlantic 10 | 44-39 | **53.0%** |
-| Missouri Valley | 28-25 | **52.8%** |
 | Mid-American | 38-35 | **52.1%** |
+| Ohio Valley | 26-24 | **52.0%** |
 | Southwestern Athletic | 26-24 | **52.0%** |
 | Big 12 | 57-53 | **51.8%** |
 | Big East | 33-32 | **50.8%** |
@@ -114,8 +114,8 @@ python validation/run_all_backtests.py
 | Southland | 23-23 | **50.0%** |
 | Southeastern | 59-62 | **48.8%** |
 | Conference USA | 27-29 | **48.2%** |
+| Big West | 28-32 | **46.7%** |
 | Metro | 27-31 | **46.6%** |
-| Big West | 27-32 | **45.8%** |
 | Big Ten | 58-72 | **44.6%** |
 | Sun Belt | 26-33 | **44.1%** |
 | Horizon League | 19-25 | **43.2%** |
@@ -130,7 +130,7 @@ python validation/run_all_backtests.py
 
 #### Combined Statistics
 
-- **Total Predictions**: 1661
+- **Total Predictions**: 1665
 - **Overall Winner Accuracy**: 50.5%
 
 #### 📅 Predictions for Today (2026-12-12)
