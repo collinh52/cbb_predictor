@@ -66,18 +66,18 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 14, 2026 at 03:00 AM
+**Last Updated**: December 14, 2026 at 08:09 PM
 
-![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.3%25-yellowgreen)
+![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.4%25-yellowgreen)
 
 #### 🏆 Rolling ATS Performance
 
 | Timeframe | ATS Record | Accuracy |
 |-----------|------------|----------|
-| **Latest** (2026-12-12) | 2-7 | **22.2%** |
-| **Last 7 Days** | 10-13 | **43.5%** |
-| **Last 30 Days** | 63-67 | **48.5%** |
-| **All-Time** | 842-832 | **50.3%** |
+| **Latest** (2026-12-13) | 3-1 | **75.0%** |
+| **Last 7 Days** | 13-14 | **48.1%** |
+| **Last 30 Days** | 66-68 | **49.3%** |
+| **All-Time** | 845-833 | **50.4%** |
 
 **Over/Under Accuracy**: 52.0%
 
@@ -85,10 +85,10 @@ python validation/run_all_backtests.py
 
 | Confidence | Record | Accuracy |
 |------------|--------|----------|
-| **50%+** | 293-283 | **50.9%** |
-| **60%+** | 144-127 | **53.1%** |
-| **70%+** | 57-48 | **54.3%** |
-| **80%+** | 23-17 | **57.5%** |
+| **50%+** | 294-284 | **50.9%** |
+| **60%+** | 144-128 | **52.9%** |
+| **70%+** | 57-49 | **53.8%** |
+| **80%+** | 23-18 | **56.1%** |
 
 #### 🏀 ATS Accuracy by Conference
 
@@ -102,12 +102,12 @@ python validation/run_all_backtests.py
 | Southern | 26-19 | **57.8%** |
 | Atlantic Coast | 61-49 | **55.5%** |
 | Summit League | 17-14 | **54.8%** |
-| Mid-Eastern Athletic | 23-19 | **54.8%** |
 | Missouri Valley | 29-25 | **53.7%** |
-| Ohio Valley | 26-24 | **52.0%** |
+| Mid-Eastern Athletic | 23-20 | **53.5%** |
+| Ohio Valley | 27-24 | **52.9%** |
 | Southwestern Athletic | 26-24 | **52.0%** |
-| Big 12 | 57-53 | **51.8%** |
 | Atlantic 10 | 44-41 | **51.8%** |
+| Big 12 | 57-54 | **51.4%** |
 | Mid-American | 38-37 | **50.7%** |
 | America East | 19-19 | **50.0%** |
 | Southland | 23-23 | **50.0%** |
@@ -116,11 +116,11 @@ python validation/run_all_backtests.py
 | Conference USA | 27-29 | **48.2%** |
 | Big West | 28-32 | **46.7%** |
 | Metro | 27-32 | **45.8%** |
-| Big Ten | 58-73 | **44.3%** |
+| Big Ten | 60-73 | **45.1%** |
 | Sun Belt | 27-34 | **44.3%** |
 | Northeast | 15-19 | **44.1%** |
+| Atlantic Sun | 26-33 | **44.1%** |
 | Horizon League | 19-25 | **43.2%** |
-| Atlantic Sun | 25-33 | **43.1%** |
 | Coastal Athletic Association | 25-34 | **42.4%** |
 | Ivy League | 12-17 | **41.4%** |
 | Big Sky | 22-35 | **38.6%** |
@@ -130,8 +130,8 @@ python validation/run_all_backtests.py
 
 #### Combined Statistics
 
-- **Total Predictions**: 1674
-- **Overall Winner Accuracy**: 50.3%
+- **Total Predictions**: 1678
+- **Overall Winner Accuracy**: 50.4%
 
 #### 📅 Predictions for Today (2026-12-14)
 
