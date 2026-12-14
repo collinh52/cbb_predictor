@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 13, 2026 at 06:36 PM
+**Last Updated**: December 14, 2026 at 03:00 AM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.3%25-yellowgreen)
 
@@ -76,7 +76,7 @@ python validation/run_all_backtests.py
 |-----------|------------|----------|
 | **Latest** (2026-12-12) | 2-7 | **22.2%** |
 | **Last 7 Days** | 10-13 | **43.5%** |
-| **Last 30 Days** | 65-69 | **48.5%** |
+| **Last 30 Days** | 63-67 | **48.5%** |
 | **All-Time** | 842-832 | **50.3%** |
 
 **Over/Under Accuracy**: 52.0%
@@ -133,38 +133,21 @@ python validation/run_all_backtests.py
 - **Total Predictions**: 1674
 - **Overall Winner Accuracy**: 50.3%
 
-#### 📅 Predictions for Today (2026-12-13)
+#### 📅 Predictions for Today (2026-12-14)
 
 | Matchup | Spread Pick | Total Pick | Confidence |
 |---------|-------------|------------|------------|
-| North Carolina Central Eagles @ Iowa State Cyclones | **AWAY** (+40.5) | **UNDER** (136.0) | 48% |
-| Coppin St Eagles @ West Virginia Mountaineers | **AWAY** (+39.0) | **UNDER** (137.0) | 87% |
-| UT-Arlington Mavericks @ Arkansas Razorbacks | **AWAY** (+24.0) | **UNDER** (156.5) | 75% |
-| Navy Midshipmen @ West Florida Argonauts | **AWAY** (+5.0) | **OVER** (134.5) | 52% |
-| Alabama St Hornets @ Auburn Tigers | **AWAY** (+35.5) | **OVER** (143.0) | 63% |
-| New Orleans Privateers @ Grambling St Tigers | **AWAY** (+5.0) | **OVER** (147.5) | 49% |
-| Western Illinois Leathernecks @ Iowa Hawkeyes | **AWAY** (+32.0) | **OVER** (132.5) | 58% |
-| Western Carolina Catamounts @ Virginia Cavaliers | **AWAY** (+28.5) | **UNDER** (148.0) | 58% |
-| Alabama A&M Bulldogs @ Georgia Bulldogs | **AWAY** (+26.5) | **OVER** (152.0) | 63% |
-| LSU Tigers @ Houston Cougars | **HOME** (-12.0) | **UNDER** (145.0) | 59% |
-| Radford Highlanders @ Virginia Tech Hokies | **AWAY** (+20.0) | **OVER** (145.5) | 83% |
-| Alcorn St Braves @ Florida Gulf Coast Eagles | **AWAY** (+18.0) | **UNDER** (152.5) | 88% |
-| Eastern Washington Eagles @ Portland Pilots | **HOME** (-4.0) | **UNDER** (155.5) | 68% |
-| Abilene Christian Wildcats @ Utah Utes | **AWAY** (+12.0) | **UNDER** (140.0) | 56% |
-| Northeastern Huskies @ Vermont Catamounts | **HOME** (-3.5) | **UNDER** (149.0) | 56% |
-| Le Moyne Dolphins @ Fairfield Stags | **HOME** (-6.0) | **OVER** (141.0) | 49% |
-| North Dakota St Bison @ Illinois St Redbirds | **AWAY** (+12.0) | **UNDER** (147.5) | 73% |
-| USC Trojans @ Texas Tech Red Raiders | **HOME** (-5.0) | **OVER** (145.5) | 51% |
-| UCLA Bruins @ Washington Huskies | **HOME** (+9.0) | **OVER** (145.0) | 35% |
-| East Carolina Pirates @ Appalachian St Mountaineers | **AWAY** (+5.0) | **OVER** (138.5) | 51% |
-| Drexel Dragons @ NJIT Highlanders | **HOME** (+4.0) | **UNDER** (133.5) | 50% |
-| American Eagles @ Maryland-Eastern Shore Hawks | **HOME** (+13.0) | **OVER** (130.0) | 49% |
-| Monmouth Hawks @ Robert Morris Colonials | **HOME** (+1.0) | **OVER** (137.0) | 23% |
-| Central Connecticut St Blue Devils @ Loyola (MD) Greyhounds | **HOME** (+1.0) | **OVER** (132.0) | 65% |
-| Pepperdine Waves @ Sacramento St Hornets | **HOME** (+4.5) | **OVER** (153.5) | 43% |
-| McNeese Cowboys @ Loyola Marymount Lions | **HOME** (+2.5) | **UNDER** (145.5) | 41% |
-| Lipscomb Bisons @ Eastern Kentucky Colonels | **AWAY** (+1.5) | **UNDER** (157.0) | 10% |
-| Texas State Bobcats @ North Texas Mean Green | **HOME** (+2.5) | **OVER** (132.5) | 18% |
+| Stetson Hatters @ Cincinnati Bearcats | **AWAY** (+30.0) | **UNDER** (148.0) | 74% |
+| N Colorado Bears @ Stanford Cardinal | **AWAY** (+21.5) | **OVER** (140.0) | 77% |
+| Winthrop Eagles @ Wyoming Cowboys | **AWAY** (+22.0) | **UNDER** (160.5) | 84% |
+| Towson Tigers @ Howard Bison | **HOME** (-0.5) | **UNDER** (137.5) | 60% |
+| Northwestern St Demons @ Tenn-Martin Skyhawks | **AWAY** (+8.5) | **UNDER** (129.5) | 90% |
+| McNeese Cowboys @ Santa Clara Broncos | **HOME** (-4.0) | **UNDER** (153.5) | 46% |
+| Charleston Cougars @ Belmont Bruins | **HOME** (-1.0) | **OVER** (154.5) | 41% |
+| Queens University Royals @ Sacred Heart Pioneers | **HOME** (+5.5) | **UNDER** (166.5) | 38% |
+| Denver Pioneers @ Utah Tech Trailblazers | **HOME** (-1.5) | **OVER** (146.0) | 65% |
+| Cal Baptist Lancers @ UC Davis Aggies | **AWAY** (+3.0) | **UNDER** (142.0) | 31% |
+| Arizona St Sun Devils @ Oregon St Beavers | **AWAY** (+1.0) | **UNDER** (154.0) | 40% |
 
 > 📈 *ATS = Against The Spread (with Vegas lines). Updated daily via GitHub Actions.*
 
@@ -174,7 +157,7 @@ python validation/run_all_backtests.py
 
 ### 🏆 Top 25 Team Rankings
 
-*Updated: December 13, 2026*
+*Updated: December 14, 2026*
 
 | Rank | Team | Record | Rating | Off | Def |
 |------|------|--------|--------|-----|-----|
