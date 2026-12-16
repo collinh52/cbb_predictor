@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 16, 2026 at 02:59 PM
+**Last Updated**: December 16, 2026 at 08:41 PM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.5%25-yellowgreen)
 
@@ -166,6 +166,7 @@ python validation/run_all_backtests.py
 | South Alabama Jaguars @ Arkansas St Red Wolves | **HOME** (-6.5) | **UNDER** (159.0) | 57% |
 | Oakland Golden Grizzlies @ Toledo Rockets | **HOME** (-5.0) | **OVER** (153.5) | 58% |
 | Norfolk St Spartans @ Columbia Lions | **AWAY** (+11.5) | **OVER** (144.0) | 69% |
+| Illinois St Redbirds @ Murray St Racers | **AWAY** (+9.0) | **OVER** (150.0) | 48% |
 | Dartmouth Big Green @ Temple Owls | **AWAY** (+10.0) | **UNDER** (150.0) | 59% |
 | Georgia St Panthers @ James Madison Dukes | **AWAY** (+8.0) | **UNDER** (148.5) | 41% |
 | Akron Zips @ Buffalo Bulls | **AWAY** (-4.5) | **OVER** (141.0) | 69% |
