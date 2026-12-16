@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 15, 2026 at 09:11 AM
+**Last Updated**: December 15, 2026 at 11:56 PM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.4%25-yellowgreen)
 
@@ -74,12 +74,12 @@ python validation/run_all_backtests.py
 
 | Timeframe | ATS Record | Accuracy |
 |-----------|------------|----------|
-| **Latest** (2026-12-13) | 3-1 | **75.0%** |
-| **Last 7 Days** | 13-14 | **48.1%** |
-| **Last 30 Days** | 65-66 | **49.6%** |
-| **All-Time** | 845-833 | **50.4%** |
+| **Latest** (2026-12-14) | 1-0 | **100.0%** |
+| **Last 7 Days** | 14-14 | **50.0%** |
+| **Last 30 Days** | 66-66 | **50.0%** |
+| **All-Time** | 846-833 | **50.4%** |
 
-**Over/Under Accuracy**: 52.0%
+**Over/Under Accuracy**: 52.1%
 
 #### 🎯 Accuracy by Confidence (ATS)
 
@@ -97,8 +97,8 @@ python validation/run_all_backtests.py
 | Big South | 28-9 | **75.7%** |
 | Mountain West | 49-29 | **62.8%** |
 | United Athletic | 23-15 | **60.5%** |
+| West Coast | 30-21 | **58.8%** |
 | Patriot League | 17-12 | **58.6%** |
-| West Coast | 29-21 | **58.0%** |
 | Southern | 26-19 | **57.8%** |
 | Atlantic Coast | 61-49 | **55.5%** |
 | Summit League | 17-14 | **54.8%** |
@@ -108,9 +108,9 @@ python validation/run_all_backtests.py
 | Southwestern Athletic | 26-24 | **52.0%** |
 | Atlantic 10 | 44-41 | **51.8%** |
 | Big 12 | 57-54 | **51.4%** |
+| Southland | 24-23 | **51.1%** |
 | Mid-American | 38-37 | **50.7%** |
 | America East | 19-19 | **50.0%** |
-| Southland | 23-23 | **50.0%** |
 | Big East | 33-34 | **49.3%** |
 | Southeastern | 60-62 | **49.2%** |
 | Conference USA | 27-29 | **48.2%** |
@@ -130,7 +130,7 @@ python validation/run_all_backtests.py
 
 #### Combined Statistics
 
-- **Total Predictions**: 1678
+- **Total Predictions**: 1679
 - **Overall Winner Accuracy**: 50.4%
 
 #### 📅 Predictions for Today (2026-12-15)
