@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 16, 2026 at 08:41 PM
+**Last Updated**: December 17, 2026 at 10:41 AM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.5%25-yellowgreen)
 
@@ -74,53 +74,53 @@ python validation/run_all_backtests.py
 
 | Timeframe | ATS Record | Accuracy |
 |-----------|------------|----------|
-| **Latest** (2026-12-15) | 4-0 | **100.0%** |
-| **Last 7 Days** | 16-10 | **61.5%** |
-| **Last 30 Days** | 70-65 | **51.9%** |
-| **All-Time** | 850-833 | **50.5%** |
+| **Latest** (2026-12-16) | 8-7 | **53.3%** |
+| **Last 7 Days** | 21-17 | **55.3%** |
+| **Last 30 Days** | 77-71 | **52.0%** |
+| **All-Time** | 858-840 | **50.5%** |
 
-**Over/Under Accuracy**: 52.0%
+**Over/Under Accuracy**: 51.9%
 
 #### 🎯 Accuracy by Confidence (ATS)
 
 | Confidence | Record | Accuracy |
 |------------|--------|----------|
-| **50%+** | 297-284 | **51.1%** |
-| **60%+** | 146-128 | **53.3%** |
-| **70%+** | 57-49 | **53.8%** |
-| **80%+** | 23-18 | **56.1%** |
+| **50%+** | 301-290 | **50.9%** |
+| **60%+** | 149-132 | **53.0%** |
+| **70%+** | 59-53 | **52.7%** |
+| **80%+** | 23-21 | **52.3%** |
 
 #### 🏀 ATS Accuracy by Conference
 
 | Conference | Record | Accuracy |
 |------------|--------|----------|
 | Big South | 28-9 | **75.7%** |
-| Mountain West | 49-29 | **62.8%** |
-| United Athletic | 23-15 | **60.5%** |
+| Mountain West | 49-30 | **62.0%** |
+| United Athletic | 23-16 | **59.0%** |
 | West Coast | 30-21 | **58.8%** |
 | Southern | 27-19 | **58.7%** |
 | Patriot League | 17-12 | **58.6%** |
-| Atlantic Coast | 62-49 | **55.9%** |
-| Missouri Valley | 31-25 | **55.4%** |
-| Summit League | 17-14 | **54.8%** |
+| Summit League | 18-14 | **56.2%** |
+| Missouri Valley | 32-25 | **56.1%** |
+| Atlantic Coast | 62-50 | **55.4%** |
 | Mid-Eastern Athletic | 23-20 | **53.5%** |
 | Ohio Valley | 27-24 | **52.9%** |
-| Southwestern Athletic | 26-24 | **52.0%** |
+| Big 12 | 58-54 | **51.8%** |
 | Atlantic 10 | 44-41 | **51.8%** |
-| Big 12 | 57-54 | **51.4%** |
+| Mid-American | 40-38 | **51.3%** |
 | Southland | 24-23 | **51.1%** |
-| Mid-American | 38-37 | **50.7%** |
+| Southwestern Athletic | 26-25 | **51.0%** |
 | America East | 19-19 | **50.0%** |
+| Southeastern | 61-62 | **49.6%** |
 | Big East | 33-34 | **49.3%** |
-| Southeastern | 60-62 | **49.2%** |
 | Conference USA | 27-29 | **48.2%** |
 | Big West | 28-32 | **46.7%** |
 | Metro | 27-32 | **45.8%** |
-| Big Ten | 60-73 | **45.1%** |
+| Sun Belt | 30-36 | **45.5%** |
+| Big Ten | 60-75 | **44.4%** |
 | Horizon League | 20-25 | **44.4%** |
-| Sun Belt | 27-34 | **44.3%** |
-| Northeast | 15-19 | **44.1%** |
-| Atlantic Sun | 26-33 | **44.1%** |
+| Atlantic Sun | 27-34 | **44.3%** |
+| Northeast | 15-20 | **42.9%** |
 | Coastal Athletic Association | 25-34 | **42.4%** |
 | Ivy League | 12-17 | **41.4%** |
 | Big Sky | 22-35 | **38.6%** |
@@ -130,58 +130,26 @@ python validation/run_all_backtests.py
 
 #### Combined Statistics
 
-- **Total Predictions**: 1683
+- **Total Predictions**: 1698
 - **Overall Winner Accuracy**: 50.5%
 
-#### 📅 Predictions for Today (2026-12-16)
+#### 📅 Predictions for Today (2026-12-17)
 
 | Matchup | Spread Pick | Total Pick | Confidence |
 |---------|-------------|------------|------------|
-| LIU Sharks @ Louisville Cardinals | **HOME** (-32.5) | **UNDER** (152.0) | 69% |
-| Alabama St Hornets @ West Florida Argonauts | **AWAY** (+4.0) | **OVER** (140.0) | 49% |
-| Alcorn St Braves @ Miami Hurricanes | **AWAY** (+47.5) | **UNDER** (161.0) | 92% |
-| Canisius Golden Griffins @ Syracuse Orange | **AWAY** (+32.5) | **UNDER** (143.0) | 63% |
-| Morehead St Eagles @ Tennessee Volunteers | **AWAY** (+31.5) | **UNDER** (143.5) | 67% |
-| West Georgia Wolves @ Georgia Bulldogs | **AWAY** (+30.0) | **UNDER** (160.5) | 49% |
-| Northern Arizona Lumberjacks @ West Virginia Mountaineers | **AWAY** (+28.0) | **UNDER** (135.5) | 86% |
-| Saint Peter's Peacocks @ Rutgers Scarlet Knights | **AWAY** (+21.5) | **OVER** (135.5) | 62% |
-| Southern Jaguars @ Oregon Ducks | **AWAY** (+28.5) | **UNDER** (155.0) | 81% |
-| Maryland-Eastern Shore Hawks @ Saint Joseph's Hawks | **AWAY** (+27.0) | **OVER** (134.0) | 59% |
-| Texas Southern Tigers @ Minnesota Golden Gophers | **AWAY** (+30.5) | **UNDER** (149.0) | 82% |
-| Mercyhurst Lakers @ Northwestern Wildcats | **AWAY** (+16.5) | **OVER** (131.5) | 71% |
-| Oral Roberts Golden Eagles @ Oklahoma St Cowboys | **AWAY** (+24.5) | **OVER** (154.0) | 77% |
-| Florida Int'l Golden Panthers @ UCF Knights | **AWAY** (+17.0) | **UNDER** (167.0) | 72% |
-| Sacred Heart Pioneers @ Georgetown Hoyas | **AWAY** (+22.0) | **UNDER** (161.0) | 91% |
-| Jacksonville Dolphins @ Florida St Seminoles | **AWAY** (+23.5) | **UNDER** (158.0) | 83% |
-| Memphis Tigers @ Texas Longhorns | **AWAY** (+15.5) | **UNDER** (161.5) | 65% |
-| South Carolina Upstate Spartans @ Butler Bulldogs | **AWAY** (+23.0) | **UNDER** (155.5) | 84% |
-| Utah Valley Wolverines @ Boise State Broncos | **AWAY** (+16.0) | **UNDER** (161.0) | 82% |
-| Albany Great Danes @ St. Bonaventure Bonnies | **AWAY** (+19.5) | **OVER** (143.0) | 59% |
-| Stetson Hatters @ Wright St Raiders | **AWAY** (+16.5) | **OVER** (147.5) | 62% |
-| UNC Asheville Bulldogs @ Queens University Royals | **AWAY** (+9.0) | **UNDER** (164.5) | 78% |
-| Tenn-Martin Skyhawks @ Penn State Nittany Lions | **AWAY** (+9.0) | **UNDER** (148.0) | 90% |
-| Lipscomb Bisons @ Western Kentucky Hilltoppers | **AWAY** (+13.5) | **UNDER** (160.5) | 71% |
-| Coastal Carolina Chanticleers @ Georgia Southern Eagles | **HOME** (-2.5) | **UNDER** (153.5) | 55% |
-| South Carolina St Bulldogs @ Chattanooga Mocs | **AWAY** (+14.0) | **UNDER** (145.5) | 54% |
-| South Alabama Jaguars @ Arkansas St Red Wolves | **HOME** (-6.5) | **UNDER** (159.0) | 57% |
-| Oakland Golden Grizzlies @ Toledo Rockets | **HOME** (-5.0) | **OVER** (153.5) | 58% |
-| Norfolk St Spartans @ Columbia Lions | **AWAY** (+11.5) | **OVER** (144.0) | 69% |
-| Illinois St Redbirds @ Murray St Racers | **AWAY** (+9.0) | **OVER** (150.0) | 48% |
-| Dartmouth Big Green @ Temple Owls | **AWAY** (+10.0) | **UNDER** (150.0) | 59% |
-| Georgia St Panthers @ James Madison Dukes | **AWAY** (+8.0) | **UNDER** (148.5) | 41% |
-| Akron Zips @ Buffalo Bulls | **AWAY** (-4.5) | **OVER** (141.0) | 69% |
-| UL Monroe Warhawks @ Louisiana Ragin' Cajuns | **AWAY** (+9.0) | **OVER** (135.5) | 58% |
-| Portland Pilots @ Utah Utes | **AWAY** (+11.5) | **UNDER** (150.0) | 63% |
-| Winthrop Eagles @ North Texas Mean Green | **AWAY** (+14.0) | **UNDER** (158.5) | 71% |
-| Charleston Southern Buccaneers @ North Florida Ospreys | **HOME** (-2.5) | **OVER** (166.0) | 42% |
-| Miami (OH) RedHawks @ Bowling Green Falcons | **HOME** (+2.5) | **UNDER** (157.0) | 29% |
-| Old Dominion Monarchs @ Marshall Thundering Herd | **HOME** (-2.0) | **OVER** (139.5) | 72% |
-| San Francisco Dons @ Texas State Bobcats | **AWAY** (+8.5) | **OVER** (137.5) | 38% |
-| Bellarmine Knights @ Southern Indiana Screaming Eagles | **HOME** (+2.0) | **OVER** (137.5) | 44% |
-| Louisiana Tech Bulldogs @ Troy Trojans | **HOME** (+3.0) | **UNDER** (134.5) | 12% |
-| Ohio Bobcats @ Ball State Cardinals | **HOME** (+4.5) | **UNDER** (150.0) | 28% |
-| Longwood Lancers @ Elon Phoenix | **AWAY** (+4.0) | **UNDER** (155.5) | 23% |
-| Alabama Crimson Tide @ South Florida Bulls | **HOME** (+7.5) | **UNDER** (176.5) | 20% |
+| Grambling St Tigers @ Duke Blue Devils | **HOME** (-34.5) | **UNDER** (147.5) | 81% |
+| Holy Cross Crusaders @ Texas A&M Aggies | **AWAY** (+42.0) | **UNDER** (161.0) | 77% |
+| Nicholls St Colonels @ Houston Christian Huskies | **HOME** (-9.0) | **UNDER** (144.0) | 79% |
+| Mt. St. Mary's Mountaineers @ Nebraska Cornhuskers | **AWAY** (+33.0) | **UNDER** (145.0) | 90% |
+| Jackson St Tigers @ Oklahoma Sooners | **AWAY** (+28.5) | **OVER** (142.0) | 91% |
+| Bethune-Cookman Wildcats @ Iowa Hawkeyes | **AWAY** (+24.5) | **OVER** (141.0) | 49% |
+| Cleveland St Vikings @ Oregon St Beavers | **AWAY** (+24.0) | **UNDER** (156.5) | 53% |
+| North Carolina A&T Aggies @ Howard Bison | **HOME** (-5.0) | **OVER** (146.5) | 58% |
+| Coppin St Eagles @ Liberty Flames | **AWAY** (+20.5) | **OVER** (134.5) | 70% |
+| Green Bay Phoenix @ North Dakota Fighting Hawks | **HOME** (-1.5) | **UNDER** (149.0) | 48% |
+| Idaho State Bengals @ UC Davis Aggies | **AWAY** (+5.5) | **UNDER** (147.0) | 33% |
+| Middle Tennessee Blue Raiders @ UAB Blazers | **AWAY** (+5.0) | **UNDER** (149.0) | 34% |
+| Manhattan Jaspers @ Wagner Seahawks | **HOME** (-2.5) | **OVER** (137.0) | 36% |
 
 > 📈 *ATS = Against The Spread (with Vegas lines). Updated daily via GitHub Actions.*
 
@@ -191,7 +159,7 @@ python validation/run_all_backtests.py
 
 ### 🏆 Top 25 Team Rankings
 
-*Updated: December 16, 2026*
+*Updated: December 17, 2026*
 
 | Rank | Team | Record | Rating | Off | Def |
 |------|------|--------|--------|-----|-----|
