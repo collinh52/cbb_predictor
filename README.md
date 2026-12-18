@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 17, 2026 at 05:38 PM
+**Last Updated**: December 18, 2026 at 10:09 AM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.5%25-yellowgreen)
 
@@ -74,10 +74,10 @@ python validation/run_all_backtests.py
 
 | Timeframe | ATS Record | Accuracy |
 |-----------|------------|----------|
-| **Latest** (2026-12-16) | 8-7 | **53.3%** |
-| **Last 7 Days** | 21-17 | **55.3%** |
-| **Last 30 Days** | 77-71 | **52.0%** |
-| **All-Time** | 858-840 | **50.5%** |
+| **Latest** (2026-12-17) | 0-2 | **0.0%** |
+| **Last 7 Days** | 20-19 | **51.3%** |
+| **Last 30 Days** | 75-72 | **51.0%** |
+| **All-Time** | 858-842 | **50.5%** |
 
 **Over/Under Accuracy**: 51.9%
 
@@ -85,9 +85,9 @@ python validation/run_all_backtests.py
 
 | Confidence | Record | Accuracy |
 |------------|--------|----------|
-| **50%+** | 301-290 | **50.9%** |
-| **60%+** | 149-132 | **53.0%** |
-| **70%+** | 59-53 | **52.7%** |
+| **50%+** | 301-292 | **50.8%** |
+| **60%+** | 149-133 | **52.8%** |
+| **70%+** | 59-54 | **52.2%** |
 | **80%+** | 23-21 | **52.3%** |
 
 #### 🏀 ATS Accuracy by Conference
@@ -103,17 +103,17 @@ python validation/run_all_backtests.py
 | Summit League | 18-14 | **56.2%** |
 | Missouri Valley | 32-25 | **56.1%** |
 | Atlantic Coast | 62-50 | **55.4%** |
-| Mid-Eastern Athletic | 23-20 | **53.5%** |
 | Ohio Valley | 27-24 | **52.9%** |
 | Big 12 | 58-54 | **51.8%** |
 | Atlantic 10 | 44-41 | **51.8%** |
 | Mid-American | 40-38 | **51.3%** |
+| Mid-Eastern Athletic | 23-22 | **51.1%** |
 | Southland | 24-23 | **51.1%** |
 | Southwestern Athletic | 26-25 | **51.0%** |
 | America East | 19-19 | **50.0%** |
 | Southeastern | 61-62 | **49.6%** |
 | Big East | 33-34 | **49.3%** |
-| Conference USA | 27-29 | **48.2%** |
+| Conference USA | 27-30 | **47.4%** |
 | Big West | 28-32 | **46.7%** |
 | Metro | 27-32 | **45.8%** |
 | Sun Belt | 30-36 | **45.5%** |
@@ -121,7 +121,7 @@ python validation/run_all_backtests.py
 | Horizon League | 20-25 | **44.4%** |
 | Atlantic Sun | 27-34 | **44.3%** |
 | Northeast | 15-20 | **42.9%** |
-| Coastal Athletic Association | 25-34 | **42.4%** |
+| Coastal Athletic Association | 25-35 | **41.7%** |
 | Ivy League | 12-17 | **41.4%** |
 | Big Sky | 22-35 | **38.6%** |
 | American | 25-42 | **37.3%** |
@@ -130,10 +130,10 @@ python validation/run_all_backtests.py
 
 #### Combined Statistics
 
-- **Total Predictions**: 1698
+- **Total Predictions**: 1700
 - **Overall Winner Accuracy**: 50.5%
 
-#### 📅 Predictions for Today (2026-12-17)
+#### 📅 Recent Predictions (2026-12-17)
 
 | Matchup | Spread Pick | Total Pick | Confidence |
 |---------|-------------|------------|------------|
@@ -159,7 +159,7 @@ python validation/run_all_backtests.py
 
 ### 🏆 Top 25 Team Rankings
 
-*Updated: December 17, 2026*
+*Updated: December 18, 2026*
 
 | Rank | Team | Record | Rating | Off | Def |
 |------|------|--------|--------|-----|-----|
