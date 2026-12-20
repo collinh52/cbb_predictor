@@ -66,29 +66,29 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 19, 2026 at 04:19 PM
+**Last Updated**: December 20, 2026 at 09:49 AM
 
-![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.5%25-yellowgreen)
+![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.8%25-yellowgreen)
 
 #### 🏆 Rolling ATS Performance
 
 | Timeframe | ATS Record | Accuracy |
 |-----------|------------|----------|
-| **Latest** (2026-12-18) | 3-1 | **75.0%** |
-| **Last 7 Days** | 21-18 | **53.8%** |
-| **Last 30 Days** | 73-71 | **50.7%** |
-| **All-Time** | 861-843 | **50.5%** |
+| **Latest** (2026-12-19) | 16-7 | **69.6%** |
+| **Last 7 Days** | 35-18 | **66.0%** |
+| **Last 30 Days** | 85-78 | **52.1%** |
+| **All-Time** | 876-851 | **50.8%** |
 
-**Over/Under Accuracy**: 52.0%
+**Over/Under Accuracy**: 52.2%
 
 #### 🎯 Accuracy by Confidence (ATS)
 
 | Confidence | Record | Accuracy |
 |------------|--------|----------|
-| **50%+** | 303-293 | **50.8%** |
-| **60%+** | 150-134 | **52.8%** |
-| **70%+** | 60-54 | **52.6%** |
-| **80%+** | 24-21 | **53.3%** |
+| **50%+** | 313-298 | **51.2%** |
+| **60%+** | 157-137 | **53.4%** |
+| **70%+** | 65-54 | **54.6%** |
+| **80%+** | 27-21 | **56.2%** |
 
 #### 🏀 ATS Accuracy by Conference
 
@@ -98,28 +98,28 @@ python validation/run_all_backtests.py
 | Mountain West | 50-30 | **62.5%** |
 | United Athletic | 23-16 | **59.0%** |
 | West Coast | 30-21 | **58.8%** |
-| Southern | 27-19 | **58.7%** |
 | Patriot League | 17-12 | **58.6%** |
+| Southern | 29-21 | **58.0%** |
+| Missouri Valley | 34-26 | **56.7%** |
 | Summit League | 18-14 | **56.2%** |
-| Missouri Valley | 33-26 | **55.9%** |
-| Atlantic Coast | 62-50 | **55.4%** |
+| Atlantic Coast | 63-51 | **55.3%** |
 | Ohio Valley | 27-24 | **52.9%** |
-| Atlantic 10 | 45-41 | **52.3%** |
-| Southwestern Athletic | 27-25 | **51.9%** |
-| Big 12 | 58-54 | **51.8%** |
-| Mid-American | 40-38 | **51.3%** |
-| Mid-Eastern Athletic | 23-22 | **51.1%** |
-| Southland | 24-23 | **51.1%** |
+| Atlantic 10 | 46-41 | **52.9%** |
+| Southwestern Athletic | 28-25 | **52.8%** |
+| Big 12 | 59-54 | **52.2%** |
+| Mid-Eastern Athletic | 24-22 | **52.2%** |
+| Southland | 27-25 | **51.9%** |
+| Mid-American | 41-39 | **51.2%** |
+| Big East | 36-35 | **50.7%** |
 | America East | 19-19 | **50.0%** |
 | Southeastern | 61-62 | **49.6%** |
-| Big East | 33-34 | **49.3%** |
+| Sun Belt | 33-36 | **47.8%** |
 | Conference USA | 27-30 | **47.4%** |
 | Big West | 28-32 | **46.7%** |
 | Metro | 27-32 | **45.8%** |
-| Sun Belt | 30-36 | **45.5%** |
 | Big Ten | 60-75 | **44.4%** |
+| Atlantic Sun | 28-35 | **44.4%** |
 | Horizon League | 20-25 | **44.4%** |
-| Atlantic Sun | 27-34 | **44.3%** |
 | Northeast | 15-20 | **42.9%** |
 | Coastal Athletic Association | 26-35 | **42.6%** |
 | Ivy League | 12-17 | **41.4%** |
@@ -130,10 +130,10 @@ python validation/run_all_backtests.py
 
 #### Combined Statistics
 
-- **Total Predictions**: 1704
-- **Overall Winner Accuracy**: 50.5%
+- **Total Predictions**: 1727
+- **Overall Winner Accuracy**: 50.8%
 
-#### 📅 Predictions for Today (2026-12-19)
+#### 📅 Recent Predictions (2026-12-19)
 
 | Matchup | Spread Pick | Total Pick | Confidence |
 |---------|-------------|------------|------------|
@@ -225,7 +225,7 @@ python validation/run_all_backtests.py
 
 ### 🏆 Top 25 Team Rankings
 
-*Updated: December 19, 2026*
+*Updated: December 20, 2026*
 
 | Rank | Team | Record | Rating | Off | Def |
 |------|------|--------|--------|-----|-----|
