@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 23, 2026 at 11:02 AM
+**Last Updated**: December 23, 2026 at 06:28 PM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.5%25-yellowgreen)
 
@@ -137,7 +137,10 @@ python validation/run_all_backtests.py
 
 | Matchup | Spread Pick | Total Pick | Confidence |
 |---------|-------------|------------|------------|
+| Idaho Vandals @ Arizona St Sun Devils | **AWAY** (+21.5) | **UNDER** (145.0) | 61% |
+| SE Louisiana Lions @ Dayton Flyers | **AWAY** (+17.0) | **UNDER** (142.5) | 88% |
 | St. John's Red Storm @ Seton Hall Pirates | **HOME** (+6.5) | **UNDER** (143.5) | 77% |
+| Ohio Bobcats @ Robert Morris Colonials | **HOME** (+6.0) | **UNDER** (150.5) | 19% |
 
 > 📈 *ATS = Against The Spread (with Vegas lines). Updated daily via GitHub Actions.*
 
