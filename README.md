@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 23, 2026 at 06:28 PM
+**Last Updated**: December 24, 2026 at 11:02 AM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.5%25-yellowgreen)
 
@@ -74,10 +74,10 @@ python validation/run_all_backtests.py
 
 | Timeframe | ATS Record | Accuracy |
 |-----------|------------|----------|
-| **Latest** (2026-12-22) | 4-9 | **30.8%** |
-| **Last 7 Days** | 39-37 | **51.3%** |
-| **Last 30 Days** | 92-95 | **49.2%** |
-| **All-Time** | 889-870 | **50.5%** |
+| **Latest** (2026-12-23) | 0-1 | **0.0%** |
+| **Last 7 Days** | 31-31 | **50.0%** |
+| **Last 30 Days** | 92-96 | **48.9%** |
+| **All-Time** | 889-871 | **50.5%** |
 
 **Over/Under Accuracy**: 52.2%
 
@@ -85,9 +85,9 @@ python validation/run_all_backtests.py
 
 | Confidence | Record | Accuracy |
 |------------|--------|----------|
-| **50%+** | 320-311 | **50.7%** |
-| **60%+** | 162-149 | **52.1%** |
-| **70%+** | 69-61 | **53.1%** |
+| **50%+** | 320-312 | **50.6%** |
+| **60%+** | 162-150 | **51.9%** |
+| **70%+** | 69-62 | **52.7%** |
 | **80%+** | 28-23 | **54.9%** |
 
 #### 🏀 ATS Accuracy by Conference
@@ -109,8 +109,8 @@ python validation/run_all_backtests.py
 | Big 12 | 59-55 | **51.8%** |
 | Mid-American | 41-39 | **51.2%** |
 | Southwestern Athletic | 28-27 | **50.9%** |
-| Big East | 38-37 | **50.7%** |
 | Southeastern | 62-62 | **50.0%** |
+| Big East | 38-38 | **50.0%** |
 | Southland | 28-28 | **50.0%** |
 | Sun Belt | 35-36 | **49.3%** |
 | America East | 19-20 | **48.7%** |
@@ -130,10 +130,10 @@ python validation/run_all_backtests.py
 
 #### Combined Statistics
 
-- **Total Predictions**: 1759
+- **Total Predictions**: 1760
 - **Overall Winner Accuracy**: 50.5%
 
-#### 📅 Predictions for Today (2026-12-23)
+#### 📅 Recent Predictions (2026-12-23)
 
 | Matchup | Spread Pick | Total Pick | Confidence |
 |---------|-------------|------------|------------|
@@ -150,7 +150,7 @@ python validation/run_all_backtests.py
 
 ### 🏆 Top 25 Team Rankings
 
-*Updated: December 23, 2026*
+*Updated: December 24, 2026*
 
 | Rank | Team | Record | Rating | Off | Def |
 |------|------|--------|--------|-----|-----|
