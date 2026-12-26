@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 25, 2026 at 11:13 AM
+**Last Updated**: December 26, 2026 at 10:43 AM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.5%25-yellowgreen)
 
@@ -75,8 +75,8 @@ python validation/run_all_backtests.py
 | Timeframe | ATS Record | Accuracy |
 |-----------|------------|----------|
 | **Latest** (2026-12-23) | 0-1 | **0.0%** |
-| **Last 7 Days** | 31-29 | **51.7%** |
-| **Last 30 Days** | 90-95 | **48.6%** |
+| **Last 7 Days** | 28-28 | **50.0%** |
+| **Last 30 Days** | 89-93 | **48.9%** |
 | **All-Time** | 889-871 | **50.5%** |
 
 **Over/Under Accuracy**: 52.2%
@@ -150,7 +150,7 @@ python validation/run_all_backtests.py
 
 ### 🏆 Top 25 Team Rankings
 
-*Updated: December 25, 2026*
+*Updated: December 26, 2026*
 
 | Rank | Team | Record | Rating | Off | Def |
 |------|------|--------|--------|-----|-----|
