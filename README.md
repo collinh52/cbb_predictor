@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 28, 2026 at 12:37 PM
+**Last Updated**: December 28, 2026 at 09:52 PM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.5%25-yellowgreen)
 
@@ -147,7 +147,9 @@ python validation/run_all_backtests.py
 | Washington St Cougars @ LSU Tigers | **AWAY** (+20.5) | **OVER** (152.5) | 64% |
 | Stetson Hatters @ Central Arkansas Bears | **AWAY** (+14.0) | **UNDER** (156.5) | 57% |
 | Cornell Big Red @ Washington Huskies | **AWAY** (+14.5) | **OVER** (159.5) | 64% |
+| Harvard Crimson @ Bryant Bulldogs | **HOME** (+2.0) | **UNDER** (133.5) | 47% |
 | Virginia Cavaliers @ Clemson Tigers | **HOME** (+10.5) | **UNDER** (139.5) | 64% |
+| Stonehill Skyhawks @ Dartmouth Big Green | **AWAY** (+7.5) | **OVER** (139.5) | 35% |
 | Syracuse Orange @ Florida St Seminoles | **HOME** (+1.5) | **UNDER** (160.5) | 22% |
 
 > 📈 *ATS = Against The Spread (with Vegas lines). Updated daily via GitHub Actions.*
