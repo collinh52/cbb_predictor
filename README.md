@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 27, 2026 at 05:41 PM
+**Last Updated**: December 28, 2026 at 12:37 PM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.5%25-yellowgreen)
 
@@ -75,8 +75,8 @@ python validation/run_all_backtests.py
 | Timeframe | ATS Record | Accuracy |
 |-----------|------------|----------|
 | **Latest** (2026-12-23) | 0-1 | **0.0%** |
-| **Last 7 Days** | 12-21 | **36.4%** |
-| **Last 30 Days** | 89-92 | **49.2%** |
+| **Last 7 Days** | 11-18 | **37.9%** |
+| **Last 30 Days** | 84-89 | **48.6%** |
 | **All-Time** | 889-871 | **50.5%** |
 
 **Over/Under Accuracy**: 52.2%
@@ -133,11 +133,22 @@ python validation/run_all_backtests.py
 - **Total Predictions**: 1760
 - **Overall Winner Accuracy**: 50.5%
 
-#### 📅 Predictions for Today (2026-12-27)
+#### 📅 Predictions for Today (2026-12-28)
 
 | Matchup | Spread Pick | Total Pick | Confidence |
 |---------|-------------|------------|------------|
-| Charleston Southern Buccaneers @ Old Dominion Monarchs | **AWAY** (+13.5) | **OVER** (144.5) | 83% |
+| Incarnate Word Cardinals @ Arizona Wildcats | **AWAY** (+36.5) | **UNDER** (150.5) | 57% |
+| West Florida Argonauts @ Tarleton State Texans | **HOME** (-7.5) | **UNDER** (143.5) | 67% |
+| UL Monroe Warhawks @ Oklahoma Sooners | **AWAY** (+26.5) | **OVER** (144.5) | 78% |
+| Miss Valley St Delta Devils @ Texas Tech Red Raiders | **AWAY** (+36.0) | **OVER** (135.5) | 69% |
+| Gardner-Webb Bulldogs @ Kentucky Wildcats | **AWAY** (+30.5) | **OVER** (147.5) | 50% |
+| Jackson St Tigers @ Ole Miss Rebels | **AWAY** (+34.5) | **OVER** (142.5) | 85% |
+| Campbell Fighting Camels @ Mississippi St Bulldogs | **AWAY** (+16.5) | **OVER** (153.5) | 66% |
+| Washington St Cougars @ LSU Tigers | **AWAY** (+20.5) | **OVER** (152.5) | 64% |
+| Stetson Hatters @ Central Arkansas Bears | **AWAY** (+14.0) | **UNDER** (156.5) | 57% |
+| Cornell Big Red @ Washington Huskies | **AWAY** (+14.5) | **OVER** (159.5) | 64% |
+| Virginia Cavaliers @ Clemson Tigers | **HOME** (+10.5) | **UNDER** (139.5) | 64% |
+| Syracuse Orange @ Florida St Seminoles | **HOME** (+1.5) | **UNDER** (160.5) | 22% |
 
 > 📈 *ATS = Against The Spread (with Vegas lines). Updated daily via GitHub Actions.*
 
@@ -147,7 +158,7 @@ python validation/run_all_backtests.py
 
 ### 🏆 Top 25 Team Rankings
 
-*Updated: December 27, 2026*
+*Updated: December 28, 2026*
 
 | Rank | Team | Record | Rating | Off | Def |
 |------|------|--------|--------|-----|-----|
