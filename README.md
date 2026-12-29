@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 28, 2026 at 09:52 PM
+**Last Updated**: December 29, 2026 at 11:48 AM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.5%25-yellowgreen)
 
@@ -74,10 +74,10 @@ python validation/run_all_backtests.py
 
 | Timeframe | ATS Record | Accuracy |
 |-----------|------------|----------|
-| **Latest** (2026-12-23) | 0-1 | **0.0%** |
-| **Last 7 Days** | 11-18 | **37.9%** |
-| **Last 30 Days** | 84-89 | **48.6%** |
-| **All-Time** | 889-871 | **50.5%** |
+| **Latest** (2026-12-28) | 0-1 | **0.0%** |
+| **Last 7 Days** | 4-11 | **26.7%** |
+| **Last 30 Days** | 83-87 | **48.8%** |
+| **All-Time** | 888-873 | **50.5%** |
 
 **Over/Under Accuracy**: 52.2%
 
@@ -85,7 +85,7 @@ python validation/run_all_backtests.py
 
 | Confidence | Record | Accuracy |
 |------------|--------|----------|
-| **50%+** | 320-312 | **50.6%** |
+| **50%+** | 320-313 | **50.6%** |
 | **60%+** | 162-150 | **51.9%** |
 | **70%+** | 69-62 | **52.7%** |
 | **80%+** | 28-23 | **54.9%** |
@@ -118,9 +118,9 @@ python validation/run_all_backtests.py
 | Horizon League | 21-25 | **45.7%** |
 | Big West | 28-34 | **45.2%** |
 | Metro | 27-33 | **45.0%** |
-| Atlantic Sun | 29-36 | **44.6%** |
 | Northeast | 16-20 | **44.4%** |
 | Big Ten | 61-77 | **44.2%** |
+| Atlantic Sun | 29-37 | **43.9%** |
 | Coastal Athletic Association | 26-37 | **41.3%** |
 | Ivy League | 12-18 | **40.0%** |
 | Big Sky | 22-35 | **38.6%** |
@@ -130,27 +130,40 @@ python validation/run_all_backtests.py
 
 #### Combined Statistics
 
-- **Total Predictions**: 1760
+- **Total Predictions**: 1761
 - **Overall Winner Accuracy**: 50.5%
 
-#### 📅 Predictions for Today (2026-12-28)
+#### 📅 Predictions for Today (2026-12-29)
 
 | Matchup | Spread Pick | Total Pick | Confidence |
 |---------|-------------|------------|------------|
-| Incarnate Word Cardinals @ Arizona Wildcats | **AWAY** (+36.5) | **UNDER** (150.5) | 57% |
-| West Florida Argonauts @ Tarleton State Texans | **HOME** (-7.5) | **UNDER** (143.5) | 67% |
-| UL Monroe Warhawks @ Oklahoma Sooners | **AWAY** (+26.5) | **OVER** (144.5) | 78% |
-| Miss Valley St Delta Devils @ Texas Tech Red Raiders | **AWAY** (+36.0) | **OVER** (135.5) | 69% |
-| Gardner-Webb Bulldogs @ Kentucky Wildcats | **AWAY** (+30.5) | **OVER** (147.5) | 50% |
-| Jackson St Tigers @ Ole Miss Rebels | **AWAY** (+34.5) | **OVER** (142.5) | 85% |
-| Campbell Fighting Camels @ Mississippi St Bulldogs | **AWAY** (+16.5) | **OVER** (153.5) | 66% |
-| Washington St Cougars @ LSU Tigers | **AWAY** (+20.5) | **OVER** (152.5) | 64% |
-| Stetson Hatters @ Central Arkansas Bears | **AWAY** (+14.0) | **UNDER** (156.5) | 57% |
-| Cornell Big Red @ Washington Huskies | **AWAY** (+14.5) | **OVER** (159.5) | 64% |
-| Harvard Crimson @ Bryant Bulldogs | **HOME** (+2.0) | **UNDER** (133.5) | 47% |
-| Virginia Cavaliers @ Clemson Tigers | **HOME** (+10.5) | **UNDER** (139.5) | 64% |
-| Stonehill Skyhawks @ Dartmouth Big Green | **AWAY** (+7.5) | **OVER** (139.5) | 35% |
-| Syracuse Orange @ Florida St Seminoles | **HOME** (+1.5) | **UNDER** (160.5) | 22% |
+| Seattle Redhawks @ Illinois Fighting Illini | **HOME** (-27.5) | **UNDER** (169.0) | 95% |
+| Pennsylvania Quakers @ Michigan St Spartans | **AWAY** (+24.0) | **UNDER** (151.0) | 70% |
+| South Dakota Coyotes @ Iowa Hawkeyes | **AWAY** (+23.5) | **OVER** (135.0) | 66% |
+| Samford Bulldogs @ Alabama Crimson Tide | **AWAY** (+26.5) | **UNDER** (170.0) | 49% |
+| Princeton Tigers @ Saint Mary's Gaels | **HOME** (-15.5) | **UNDER** (152.0) | 95% |
+| Southern Illinois Salukis @ Arizona St Sun Devils | **AWAY** (+16.5) | **UNDER** (147.0) | 91% |
+| Pacific Tigers @ Utah State Aggies | **AWAY** (+22.0) | **UNDER** (153.5) | 89% |
+| Omaha Mavericks @ Kansas St Wildcats | **AWAY** (+18.5) | **OVER** (150.0) | 55% |
+| UTSA Roadrunners @ Minnesota Golden Gophers | **AWAY** (+23.0) | **UNDER** (148.0) | 81% |
+| South Dakota St Jackrabbits @ Nevada Wolf Pack | **AWAY** (+18.0) | **UNDER** (149.5) | 75% |
+| Denver Pioneers @ Colorado Buffaloes | **AWAY** (+17.0) | **OVER** (146.5) | 90% |
+| Oral Roberts Golden Eagles @ TCU Horned Frogs | **AWAY** (+23.5) | **UNDER** (154.0) | 74% |
+| San Diego St Aztecs @ UCLA Bruins | **AWAY** (+9.5) | **UNDER** (148.5) | 70% |
+| Yale Bulldogs @ San Francisco Dons | **HOME** (-6.5) | **OVER** (134.0) | 84% |
+| Fresno St Bulldogs @ UC Irvine Anteaters | **AWAY** (+11.5) | **UNDER** (149.5) | 77% |
+| UIC Flames @ Murray St Racers | **AWAY** (+13.0) | **OVER** (152.0) | 54% |
+| NC State Wolfpack @ Miami Hurricanes | **AWAY** (+10.5) | **OVER** (153.5) | 57% |
+| Iona Gaels @ Merrimack Warriors | **HOME** (-4.0) | **OVER** (128.5) | 59% |
+| Northern Iowa Panthers @ Belmont Bruins | **AWAY** (+6.5) | **OVER** (145.0) | 30% |
+| Drake Bulldogs @ Indiana St Sycamores | **HOME** (+4.5) | **OVER** (140.5) | 46% |
+| Valparaiso Beacons @ Bradley Braves | **HOME** (+4.0) | **OVER** (139.0) | 54% |
+| Marist Red Foxes @ Mt. St. Mary's Mountaineers | **HOME** (+1.0) | **UNDER** (129.0) | 26% |
+| Quinnipiac Bobcats @ Rider Broncs | **HOME** (+5.0) | **OVER** (143.0) | 16% |
+| Illinois St Redbirds @ Evansville Purple Aces | **HOME** (+7.0) | **UNDER** (147.5) | 45% |
+| Siena Saints @ Fairfield Stags | **HOME** (+3.5) | **UNDER** (164.5) | 53% |
+| Pepperdine Waves @ Loyola Marymount Lions | **HOME** (+0.0) | **OVER** (145.5) | 15% |
+| Air Force Falcons @ Utah Utes | **AWAY** (+10.0) | **UNDER** (163.5) | 49% |
 
 > 📈 *ATS = Against The Spread (with Vegas lines). Updated daily via GitHub Actions.*
 
@@ -160,7 +173,7 @@ python validation/run_all_backtests.py
 
 ### 🏆 Top 25 Team Rankings
 
-*Updated: December 28, 2026*
+*Updated: December 29, 2026*
 
 | Rank | Team | Record | Rating | Off | Def |
 |------|------|--------|--------|-----|-----|
