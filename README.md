@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: December 31, 2026 at 11:44 AM
+**Last Updated**: December 31, 2026 at 07:19 PM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.7%25-yellowgreen)
 
@@ -137,7 +137,43 @@ python validation/run_all_backtests.py
 
 | Matchup | Spread Pick | Total Pick | Confidence |
 |---------|-------------|------------|------------|
+| Cornell Big Red @ Gonzaga Bulldogs | **AWAY** (+32.5) | **UNDER** (167.5) | 72% |
+| Eastern Kentucky Colonels @ West Florida Argonauts | **AWAY** (-0.0) | **OVER** (148.5) | 63% |
+| Missouri St Bears @ Sam Houston St Bearkats | **AWAY** (+14.0) | **UNDER** (142.5) | 48% |
+| North Texas Mean Green @ Wichita St Shockers | **HOME** (-9.5) | **UNDER** (145.5) | 78% |
+| Drake Bulldogs @ Murray St Racers | **AWAY** (+16.0) | **OVER** (151.0) | 79% |
+| Canisius Golden Griffins @ Marist Red Foxes | **AWAY** (+11.5) | **UNDER** (133.0) | 72% |
+| Iona Gaels @ Siena Saints | **AWAY** (+8.5) | **UNDER** (162.5) | 92% |
+| UC San Diego Tritons @ CSU Fullerton Titans | **HOME** (-6.5) | **UNDER** (165.0) | 90% |
+| Utah Tech Trailblazers @ Idaho Vandals | **HOME** (-6.0) | **UNDER** (154.0) | 53% |
+| N Colorado Bears @ Montana Grizzlies | **HOME** (-5.0) | **OVER** (144.5) | 59% |
+| Niagara Purple Eagles @ Sacred Heart Pioneers | **HOME** (-4.0) | **UNDER** (152.5) | 71% |
+| West Georgia Wolves @ Lipscomb Bisons | **HOME** (-5.5) | **UNDER** (164.5) | 82% |
+| CSU Bakersfield Roadrunners @ Utah Valley Wolverines | **AWAY** (+6.0) | **OVER** (152.5) | 51% |
+| South Alabama Jaguars @ Marshall Thundering Herd | **AWAY** (+8.0) | **OVER** (146.5) | 67% |
+| UC Irvine Anteaters @ Long Beach St 49ers | **HOME** (+10.5) | **OVER** (144.0) | 41% |
+| Portland St Vikings @ Montana St Bobcats | **AWAY** (+7.5) | **UNDER** (151.0) | 74% |
+| UConn Huskies @ Butler Bulldogs | **HOME** (+8.5) | **UNDER** (143.5) | 46% |
+| Tennessee St Tigers @ Southern Indiana Screaming Eagles | **HOME** (+8.0) | **UNDER** (149.0) | 49% |
+| North Florida Ospreys @ Abilene Christian Wildcats | **AWAY** (+6.5) | **UNDER** (162.5) | 65% |
+| Northeastern Huskies @ Charleston Cougars | **AWAY** (+7.0) | **UNDER** (163.5) | 61% |
+| Southern Utah Thunderbirds @ Eastern Washington Eagles | **AWAY** (+5.5) | **OVER** (149.5) | 62% |
+| Louisiana Tech Bulldogs @ Coastal Carolina Chanticleers | **AWAY** (-1.0) | **UNDER** (138.0) | 36% |
+| Saint Peter's Peacocks @ Quinnipiac Bobcats | **AWAY** (+4.5) | **OVER** (133.5) | 42% |
+| Middle Tennessee Blue Raiders @ Jacksonville St Gamecocks | **HOME** (-2.0) | **OVER** (138.5) | 23% |
+| Florida Int'l Golden Panthers @ New Mexico St Aggies | **AWAY** (+2.5) | **UNDER** (152.5) | 21% |
+| Louisiana Ragin' Cajuns @ Georgia Southern Eagles | **HOME** (+1.0) | **OVER** (139.0) | 37% |
+| Cal Poly Mustangs @ UC Riverside Highlanders | **HOME** (-1.0) | **OVER** (161.5) | 21% |
+| Jacksonville Dolphins @ UT-Arlington Mavericks | **AWAY** (+3.5) | **UNDER** (151.0) | 62% |
+| Merrimack Warriors @ Manhattan Jaspers | **HOME** (+3.5) | **OVER** (136.0) | 23% |
 | Marquette Golden Eagles @ Creighton Bluejays | **HOME** (+1.5) | **UNDER** (146.5) | 24% |
+| Charlotte 49ers @ Florida Atlantic Owls | **HOME** (+2.5) | **UNDER** (151.0) | 28% |
+| UC Santa Barbara Gauchos @ Cal Baptist Lancers | **HOME** (+9.0) | **UNDER** (139.5) | 24% |
+| Western Kentucky Hilltoppers @ Kennesaw St Owls | **HOME** (+2.0) | **UNDER** (159.0) | 8% |
+| CSU Northridge Matadors @ Sacramento St Hornets | **HOME** (+2.0) | **UNDER** (167.0) | 17% |
+| UIC Flames @ Belmont Bruins | **HOME** (+1.0) | **OVER** (136.0) | 50% |
+| SE Missouri St Redhawks @ Eastern Illinois Panthers | **HOME** (+4.0) | **UNDER** (139.0) | 14% |
+| Northern Arizona Lumberjacks @ Weber State Wildcats | **HOME** (+4.5) | **UNDER** (152.5) | 20% |
 
 > 📈 *ATS = Against The Spread (with Vegas lines). Updated daily via GitHub Actions.*
 
