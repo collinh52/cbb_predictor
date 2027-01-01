@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: January 01, 2027 at 11:58 AM
+**Last Updated**: January 01, 2027 at 07:17 PM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.9%25-yellowgreen)
 
@@ -137,8 +137,25 @@ python validation/run_all_backtests.py
 
 | Matchup | Spread Pick | Total Pick | Confidence |
 |---------|-------------|------------|------------|
+| California Golden Bears @ Duke Blue Devils | **HOME** (-15.5) | **UNDER** (145.5) | 62% |
+| Washington Huskies @ Michigan Wolverines | **HOME** (-13.5) | **UNDER** (162.5) | 90% |
+| Kansas St Wildcats @ Baylor Bears | **AWAY** (+15.5) | **OVER** (152.5) | 80% |
+| West Virginia Mountaineers @ Kansas Jayhawks | **HOME** (-8.5) | **UNDER** (146.5) | 94% |
+| Missouri Tigers @ Arkansas Razorbacks | **HOME** (-7.5) | **OVER** (153.5) | 76% |
+| Utah Utes @ UCF Knights | **AWAY** (+11.5) | **OVER** (148.5) | 51% |
+| USC Trojans @ Indiana Hoosiers | **HOME** (-6.5) | **UNDER** (154.5) | 60% |
+| Arizona Wildcats @ Iowa State Cyclones | **HOME** (-1.5) | **UNDER** (150.5) | 70% |
+| South Carolina Gamecocks @ LSU Tigers | **AWAY** (+12.5) | **UNDER** (150.5) | 49% |
+| Michigan St Spartans @ Nebraska Cornhuskers | **HOME** (-3.5) | **UNDER** (149.5) | 73% |
+| Georgia Bulldogs @ Ole Miss Rebels | **AWAY** (+8.5) | **OVER** (149.5) | 65% |
+| Charleston Southern Buccaneers @ Longwood Lancers | **HOME** (-4.5) | **OVER** (161.5) | 37% |
 | Fairfield Stags @ Rider Broncs | **HOME** (+9.5) | **UNDER** (141.0) | 32% |
-| Florida Gators @ Texas Longhorns | **AWAY** | - | 50% |
+| Texas Tech Red Raiders @ Cincinnati Bearcats | **HOME** (-1.5) | **UNDER** (138.5) | 37% |
+| Presbyterian Blue Hose @ Radford Highlanders | **HOME** (-1.0) | **OVER** (139.5) | 64% |
+| Alabama Crimson Tide @ Mississippi St Bulldogs | **HOME** (+1.5) | **OVER** (165.5) | 43% |
+| Kentucky Wildcats @ Oklahoma Sooners | **HOME** (+1.5) | **OVER** (142.5) | 47% |
+| Florida Gators @ Texas Longhorns | **AWAY** (+1.5) | **OVER** (155.5) | 10% |
+| UCLA Bruins @ Maryland Terrapins | **HOME** (+5.5) | **UNDER** (147.5) | 38% |
 
 > 📈 *ATS = Against The Spread (with Vegas lines). Updated daily via GitHub Actions.*
 
