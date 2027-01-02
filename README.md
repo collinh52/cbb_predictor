@@ -66,7 +66,7 @@ python validation/run_all_backtests.py
 
 ### 🎯 Live ATS Prediction Tracking
 
-**Last Updated**: January 02, 2027 at 10:58 AM
+**Last Updated**: January 02, 2027 at 05:44 PM
 
 ![ATS Accuracy](https://img.shields.io/badge/ATS_Record-50.9%25-yellowgreen)
 
@@ -137,14 +137,120 @@ python validation/run_all_backtests.py
 
 | Matchup | Spread Pick | Total Pick | Confidence |
 |---------|-------------|------------|------------|
+| Nicholls St Colonels @ East Texas A&M Lions | **HOME** (-6.5) | **UNDER** (150.0) | 93% |
+| Grambling St Tigers @ Prairie View Panthers | **HOME** (+4.0) | **UNDER** (143.0) | 71% |
+| Austin Peay Governors @ West Florida Argonauts | **AWAY** (-1.5) | **OVER** (144.5) | 53% |
+| Florida Int'l Golden Panthers @ Sam Houston St Bearkats | **AWAY** (+2.0) | **UNDER** (162.5) | 87% |
+| Le Moyne Dolphins @ LIU Sharks | **AWAY** (+1.5) | **OVER** (141.0) | 61% |
 | TCU Horned Frogs @ Houston Cougars | **HOME** (-13.5) | **UNDER** (143.5) | 76% |
 | Loyola Marymount Lions @ Seattle Redhawks | **AWAY** (+12.5) | **UNDER** (143.5) | 68% |
+| Stanford Cardinal @ Louisville Cardinals | **HOME** (-12.5) | **OVER** (142.5) | 62% |
+| St. Bonaventure Bonnies @ Saint Louis Billikens | **HOME** (-9.5) | **OVER** (150.5) | 70% |
+| SMU Mustangs @ Virginia Cavaliers | **AWAY** (+13.5) | **OVER** (145.5) | 55% |
+| Indiana St Sycamores @ Illinois St Redbirds | **AWAY** (+12.5) | **UNDER** (143.0) | 60% |
+| San Diego Toreros @ Saint Mary's Gaels | **AWAY** (+12.5) | **UNDER** (151.5) | 77% |
+| Holy Cross Crusaders @ American Eagles | **AWAY** (+15.5) | **UNDER** (143.0) | 71% |
+| Lamar Cardinals @ McNeese Cowboys | **HOME** (-10.0) | **UNDER** (161.5) | 95% |
+| South Carolina St Bulldogs @ Howard Bison | **AWAY** (+11.5) | **UNDER** (147.5) | 83% |
+| Eastern Kentucky Colonels @ Queens University Royals | **AWAY** (+12.0) | **OVER** (166.5) | 59% |
+| North Dakota Fighting Hawks @ UNLV Rebels | **AWAY** (+15.5) | **UNDER** (157.5) | 56% |
+| Western Michigan Broncos @ Akron Zips | **HOME** (-9.0) | **OVER** (150.5) | 54% |
+| Clemson Tigers @ NC State Wolfpack | **HOME** (-7.5) | **OVER** (142.5) | 64% |
+| SE Louisiana Lions @ Stephen F. Austin Lumberjacks | **AWAY** (+11.5) | **UNDER** (146.5) | 85% |
+| N Colorado Bears @ Montana St Bobcats | **AWAY** (+13.0) | **UNDER** (153.5) | 60% |
+| Maine Black Bears @ Bryant Bulldogs | **AWAY** (+9.0) | **OVER** (129.5) | 55% |
+| Maryland-Eastern Shore Hawks @ Morgan St Bears | **HOME** (-8.5) | **OVER** (136.0) | 80% |
+| Denver Pioneers @ San Francisco Dons | **HOME** (-8.5) | **OVER** (137.5) | 92% |
+| Grand Canyon Antelopes @ UC Davis Aggies | **HOME** (+13.5) | **UNDER** (156.5) | 86% |
+| Buffalo Bulls @ Kent State Golden Flashes | **HOME** (-7.0) | **OVER** (144.0) | 81% |
+| Bethune-Cookman Wildcats @ Florida A&M Rattlers | **HOME** (+16.5) | **OVER** (142.0) | 55% |
+| New Mexico Lobos @ UTEP Miners | **HOME** (+11.0) | **UNDER** (146.5) | 53% |
+| Saint Joseph's Hawks @ GW Revolutionaries | **AWAY** (+8.0) | **OVER** (144.0) | 52% |
+| Northeastern Huskies @ UNC Wilmington Seahawks | **AWAY** (+11.5) | **UNDER** (156.5) | 68% |
+| Elon Phoenix @ William & Mary Tribe | **AWAY** (+8.0) | **UNDER** (161.0) | 63% |
+| Southern Utah Thunderbirds @ Idaho Vandals | **AWAY** (+8.5) | **UNDER** (153.0) | 46% |
+| Arkansas-Pine Bluff Golden Lions @ Alabama A&M Bulldogs | **AWAY** (+12.5) | **OVER** (141.0) | 68% |
 | Colorado Buffaloes @ Oklahoma St Cowboys | **AWAY** (+12.5) | **OVER** (155.5) | 81% |
+| Eastern Michigan Eagles @ Miami (OH) RedHawks | **AWAY** (+8.0) | **OVER** (145.0) | 60% |
+| Missouri St Bears @ New Mexico St Aggies | **AWAY** (+10.5) | **OVER** (137.0) | 67% |
+| Middle Tennessee Blue Raiders @ Kennesaw St Owls | **HOME** (-5.5) | **OVER** (147.0) | 62% |
+| North Carolina A&T Aggies @ Charleston Cougars | **AWAY** (+12.0) | **UNDER** (158.5) | 72% |
+| Southern Indiana Screaming Eagles @ SE Missouri St Redhawks | **AWAY** (+7.5) | **UNDER** (146.0) | 78% |
+| NJIT Highlanders @ UMBC Retrievers | **HOME** (-4.0) | **UNDER** (143.0) | 55% |
+| Incarnate Word Cardinals @ Houston Christian Huskies | **AWAY** (+8.5) | **UNDER** (143.0) | 62% |
+| Delaware Blue Hens @ Liberty Flames | **AWAY** (+9.5) | **OVER** (143.5) | 45% |
+| Bucknell Bison @ Navy Midshipmen | **HOME** (-2.5) | **OVER** (131.0) | 60% |
+| Tennessee St Tigers @ Eastern Illinois Panthers | **HOME** (+13.0) | **OVER** (146.0) | 44% |
+| Vermont Catamounts @ Binghamton Bearcats | **HOME** (+9.0) | **OVER** (137.5) | 38% |
+| CSU Northridge Matadors @ Utah Valley Wolverines | **HOME** (-3.5) | **OVER** (159.0) | 39% |
+| Southern Jaguars @ Texas Southern Tigers | **HOME** (-3.5) | **UNDER** (156.5) | 44% |
+| New Orleans Privateers @ Northwestern St Demons | **AWAY** (+10.0) | **UNDER** (137.5) | 45% |
+| South Alabama Jaguars @ Appalachian St Mountaineers | **HOME** (-5.5) | **OVER** (135.0) | 42% |
+| Evansville Purple Aces @ Northern Iowa Panthers | **HOME** (-5.0) | **UNDER** (149.5) | 81% |
+| Southern Miss Golden Eagles @ Georgia Southern Eagles | **HOME** (-3.0) | **UNDER** (158.0) | 51% |
+| North Alabama Lions @ Lipscomb Bisons | **HOME** (-4.5) | **UNDER** (161.5) | 82% |
+| VMI Keydets @ Western Carolina Catamounts | **AWAY** (+8.5) | **UNDER** (150.5) | 45% |
 | Hawai'i Rainbow Warriors @ San José St Spartans | **HOME** (-3.5) | **OVER** (146.5) | 52% |
+| Dayton Flyers @ Davidson Wildcats | **AWAY** (+5.5) | **UNDER** (138.5) | 73% |
 | Illinois Fighting Illini @ Wisconsin Badgers | **HOME** (+14.5) | **UNDER** (167.5) | 61% |
+| Texas A&M-CC Islanders @ UT Rio Grande Valley Vaqueros | **HOME** (-2.5) | **UNDER** (141.5) | 37% |
+| North Carolina Central Eagles @ Norfolk St Spartans | **AWAY** (+7.5) | **OVER** (143.0) | 62% |
+| Ohio Bobcats @ Bowling Green Falcons | **HOME** (+0.0) | **UNDER** (160.5) | 60% |
 | Auburn Tigers @ Texas A&M Aggies | **HOME** (-3.5) | **UNDER** (165.5) | 53% |
+| Western Kentucky Hilltoppers @ Jacksonville St Gamecocks | **HOME** (+6.5) | **OVER** (142.5) | 41% |
+| UT-Arlington Mavericks @ Stetson Hatters | **HOME** (-1.5) | **UNDER** (155.0) | 77% |
+| East Carolina Pirates @ UAB Blazers | **AWAY** (+7.0) | **OVER** (147.0) | 46% |
+| Wofford Terriers @ UNC Greensboro Spartans | **HOME** (+0.0) | **OVER** (150.0) | 62% |
+| Troy Trojans @ James Madison Dukes | **AWAY** (+10.0) | **UNDER** (144.0) | 32% |
+| Utah Tech Trailblazers @ Eastern Washington Eagles | **AWAY** (+5.0) | **UNDER** (164.5) | 46% |
+| Delaware St Hornets @ Coppin St Eagles | **HOME** (-1.5) | **UNDER** (134.0) | 49% |
+| Virginia Tech Hokies @ Wake Forest Demon Deacons | **HOME** (-1.5) | **OVER** (149.5) | 38% |
+| Central Connecticut St Blue Devils @ Chicago St Cougars | **HOME** (+0.0) | **OVER** (125.5) | 67% |
+| Jacksonville Dolphins @ Abilene Christian Wildcats | **AWAY** (+5.0) | **UNDER** (144.0) | 59% |
+| Santa Clara Broncos @ Pacific Tigers | **HOME** (+7.5) | **UNDER** (153.5) | 52% |
+| UTSA Roadrunners @ Temple Owls | **AWAY** (+10.0) | **UNDER** (151.0) | 51% |
+| Ball State Cardinals @ Massachusetts Minutemen | **AWAY** (+8.5) | **UNDER** (144.0) | 24% |
+| Wagner Seahawks @ Stonehill Skyhawks | **HOME** (-1.5) | **OVER** (126.5) | 33% |
+| Stony Brook Seawolves @ Hofstra Pride | **HOME** (+4.0) | **OVER** (129.5) | 46% |
+| Southern Illinois Salukis @ Valparaiso Beacons | **AWAY** (+5.0) | **UNDER** (158.5) | 70% |
+| West Georgia Wolves @ Bellarmine Knights | **HOME** (-2.5) | **OVER** (144.5) | 61% |
+| Drexel Dragons @ Hampton Pirates | **HOME** (+0.0) | **UNDER** (135.5) | 39% |
+| Tennessee Tech Golden Eagles @ Furman Paladins | **HOME** (+1.5) | **UNDER** (171.0) | 66% |
+| Colgate Raiders @ Lafayette Leopards | **HOME** (+5.0) | **OVER** (142.5) | 39% |
+| George Mason Patriots @ Rhode Island Rams | **HOME** (+5.5) | **UNDER** (137.5) | 63% |
+| Cal Poly Mustangs @ Cal Baptist Lancers | **HOME** (+1.0) | **UNDER** (155.0) | 23% |
+| East Tennessee St Buccaneers @ Samford Bulldogs | **HOME** (+0.0) | **UNDER** (147.5) | 16% |
+| Louisiana Ragin' Cajuns @ Georgia St Panthers | **AWAY** (+5.5) | **OVER** (132.0) | 41% |
+| Providence Friars @ DePaul Blue Demons | **HOME** (-1.5) | **OVER** (140.5) | 34% |
+| Portland St Vikings @ Montana Grizzlies | **HOME** (+2.5) | **UNDER** (146.5) | 41% |
+| UL Monroe Warhawks @ Coastal Carolina Chanticleers | **AWAY** (+9.5) | **OVER** (144.0) | 28% |
+| Fordham Rams @ La Salle Explorers | **HOME** (+3.5) | **UNDER** (144.0) | 51% |
+| Boston Univ. Terriers @ Lehigh Mountain Hawks | **HOME** (+4.5) | **OVER** (145.5) | 20% |
+| Miami Hurricanes @ Pittsburgh Panthers | **HOME** (+5.5) | **UNDER** (150.5) | 42% |
+| Toledo Rockets @ Central Michigan Chippewas | **HOME** (+4.5) | **UNDER** (156.0) | 30% |
 | BYU Cougars @ Arizona St Sun Devils | **HOME** (+1.5) | **OVER** (152.5) | 19% |
+| Miss Valley St Delta Devils @ Alabama St Hornets | **AWAY** (+2.5) | **OVER** (133.5) | 32% |
+| Oregon Ducks @ Penn State Nittany Lions | **HOME** (+2.5) | **UNDER** (154.5) | 49% |
+| UC Irvine Anteaters @ CSU Fullerton Titans | **HOME** (+3.0) | **UNDER** (160.5) | 45% |
+| CSU Bakersfield Roadrunners @ Sacramento St Hornets | **AWAY** (+1.5) | **OVER** (151.5) | 37% |
+| Jackson St Tigers @ Alcorn St Braves | **HOME** (+5.0) | **UNDER** (151.0) | 13% |
+| North Florida Ospreys @ Tarleton State Texans | **AWAY** (+3.5) | **UNDER** (162.0) | 39% |
+| Army Knights @ Loyola (MD) Greyhounds | **HOME** (+2.0) | **OVER** (139.5) | 53% |
+| SIU-Edwardsville Cougars @ Western Illinois Leathernecks | **HOME** (+5.0) | **UNDER** (132.0) | 11% |
 | Vanderbilt Commodores @ Tennessee Volunteers | **HOME** (+2.5) | **UNDER** (145.5) | 11% |
+| Mercyhurst Lakers @ New Haven Chargers | **HOME** (+3.0) | **OVER** (128.5) | 15% |
+| Tenn-Martin Skyhawks @ Lindenwood Lions | **HOME** (+5.5) | **UNDER** (147.0) | 50% |
+| Northern Arizona Lumberjacks @ Idaho State Bengals | **HOME** (+1.5) | **UNDER** (144.5) | 11% |
+| Chattanooga Mocs @ The Citadel Bulldogs | **HOME** (+6.5) | **OVER** (143.5) | 29% |
+| UC San Diego Tritons @ Long Beach St 49ers | **HOME** (+1.5) | **UNDER** (146.5) | 29% |
+| Pepperdine Waves @ Portland Pilots | **HOME** (+6.0) | **UNDER** (152.5) | 5% |
+| Loyola (Chi) Ramblers @ Richmond Spiders | **AWAY** (-0.0) | **UNDER** (147.0) | 30% |
+| Louisiana Tech Bulldogs @ Old Dominion Monarchs | **AWAY** (+3.0) | **OVER** (133.0) | 37% |
+| Nevada Wolf Pack @ Wyoming Cowboys | **HOME** (+0.0) | **UNDER** (148.5) | 26% |
+| Arkansas St Red Wolves @ Marshall Thundering Herd | **HOME** (+1.0) | **UNDER** (170.0) | 5% |
+| UC Santa Barbara Gauchos @ UC Riverside Highlanders | **HOME** (+8.0) | **OVER** (141.5) | 11% |
+| Florida Gulf Coast Eagles @ Arkansas-Little Rock Trojans | **AWAY** (+2.5) | **UNDER** (154.0) | 39% |
+| North Carolina Tar Heels @ Boston College Eagles | **AWAY** (+1.5) | **UNDER** (144.5) | 20% |
 
 > 📈 *ATS = Against The Spread (with Vegas lines). Updated daily via GitHub Actions.*
 
